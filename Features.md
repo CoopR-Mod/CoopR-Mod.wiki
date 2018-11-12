@@ -3,6 +3,10 @@ _Deployed RPG_ is made for coop squads in the first place. The ultimate goal is 
 
 ## Character Development - Roleplay!
 Having a lot of experience in playing coop mission in BIS games beginning from Operation Flashpoint up to Armed Assault 3 it often felt like starting a story of a soldier temporarily and losing his lore after the mission succeeded or failed. This time your soldiers should feel unique and precious. You create a character, develop his abilities and gather this equipment over time. Persisted in a database you should never lose your combat alter ego. Still there are discussions about permadeath for specific cases or at least heavy penalties when acting too naive on the battlefield.
+### Roles
+To implement a roleplay-like feeling a role system should not be missed in action. Therefore roles will define the core capabilities of every character. An engineer is able to defuse explosives like IEDs and such. The DMR will have the best aiming skill when it comes to scoped weapons. Having a medic in your squad will raise the chances of survival for everyone.
+### Perks
+Besides having a specific role your character can still evolve into a special skillset. For instance there will be perks that increase the stamina of a character so he is more capable in flanking enemy units and therefore should be mastering assault weapons.
 
 ## Military Management
 One gameplay goal is to provide a heap of meta tasks besides marching to the frontline. As a commander you need to take care of your squads equipment all the time. For instance if you order two boxes of 7.62mm ammo these might only last for two missions. You need to request new ammo or other equipment every now and then. Be sure to use your resources wisely since you can not requests what you want and sometimes there might be a shortage of specific items.
