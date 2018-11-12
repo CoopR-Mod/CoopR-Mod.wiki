@@ -4,7 +4,7 @@ Here you will find informations about how to setup a Deployed RPG mission, how t
 ***
 
 ## Table of contents
-* [The Idea](The Idea)
+* [The Idea](https://github.com/Deployed-RPG/Deployed-Altis-Mission/wiki/The-Idea)
 * Coming Features
 * How to play
 * How to setup (_not before v1.2_)
