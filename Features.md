@@ -14,7 +14,7 @@ Characters will be available over many server instances. Progress in character d
 Based on the awesome ALiVE mod http://alivemod.com/ CoopR brings a continuous combat situation. Players should always feel like they act within an active and living warzone. CoopR tries to wrap fully around ALiVE without changing any of its features and therefore stay compatible with ALiVE updates in the future. The state of those campaign should never end for the sake of a server restart. The campaign state will be persisted and should run over weeks.
 
 ## Squad vs. Squad
-Besides being Coop centred the _squad vs. squad_ component will be very important. While each side has the goal to support their AI to win the campaign there is always the chance to encounter hostile squad throughout the missions. SvsS tasks will enforce players to sabotage, interrupt and eliminate enemy squad activities on the whole campaign.
+Besides being coop-centred the _squad vs. squad_ component will be very important. While each side has the goal to support their AI to win the campaign there is always the chance to encounter hostile squad throughout the missions. SvsS tasks will enforce players to sabotage, interrupt and eliminate enemy squad activities on the whole campaign.
 
 ## Military Management
 One gameplay goal is to provide a heap of meta tasks besides marching to the frontline. As a commander you need to take care of your squads equipment all the time. For instance if you order two boxes of 7.62mm ammo these might only last for two missions. You need to request new ammo or other equipment every now and then. Be sure to use your resources wisely since you can not requests what you want and sometimes there might be a shortage of specific items.
