@@ -1,6 +1,6 @@
 ### Welcome to the Deployed-Altis-Mission wiki!
 
-Here you will find informations about how to setup a Deployed RPG mission, how to play it and what the actual and future features are.
+Here you will find informations about what CoopR Mod is, how to setup a CoopR mission for Altis, how to play it and what the actual and future features are.
 ***
 
 ## Table of contents
