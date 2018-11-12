@@ -1,5 +1,5 @@
 # The Idea
-_Deployed RPG_ is made for coop squads in the first place. The ultimate goal is to provide a progressive gameplay throughout a campaign. Core elements of this project are the _development of roleplay-alike characters_, a _persisted campaign state_, a _dynamic combat situation_ and a _military management simulation_. Please read the following to understand the details of these gameplay concepts.
+_CoopR Mod_ is made for coop squads in the first place. The ultimate goal is to provide a progressive gameplay throughout a campaign. Core elements of this project are the _development of roleplay-alike characters_, a _persisted campaign state_, a _dynamic combat situation_ and a _military management simulation_. Please read the following to understand the details of these gameplay concepts.
 
 ## Character Development - Roleplay!
 Having a lot of experience in playing coop mission in BIS games beginning from Operation Flashpoint up to Armed Assault 3 it often felt like starting a story of a soldier temporarily and losing his lore after the mission succeeded or failed. This time your soldiers should feel unique and precious. You create a character, develop his abilities and gather this equipment over time. Persisted in a database you should never lose your combat alter ego. Still there are discussions about permadeath for specific cases or at least heavy penalties when acting too naive on the battlefield.
@@ -10,7 +10,8 @@ Besides having a specific role your character can still evolve into a special sk
 ### Persistence
 Characters will be available over many server instances. Progress in character development will be saved in the CoopR-HQ and distributed to all servers running the CoopR mod. You also can visit your character state in the CoopR HQ webapp or mobile app.
 
-## Military Management
+## Campaign State
+Based on the awesome ALiVE mod http://alivemod.com/ CoopR brings a continuous combat situation. Players should always feel like they act within an active and living warzone. CoopR tries to wrap fully around ALiVE without changing any of its features and therefore stay compatible with ALiVE updates in the future.
 
 ## Military Management
 One gameplay goal is to provide a heap of meta tasks besides marching to the frontline. As a commander you need to take care of your squads equipment all the time. For instance if you order two boxes of 7.62mm ammo these might only last for two missions. You need to request new ammo or other equipment every now and then. Be sure to use your resources wisely since you can not requests what you want and sometimes there might be a shortage of specific items.
