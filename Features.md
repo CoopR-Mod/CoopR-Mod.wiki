@@ -6,7 +6,7 @@ Having a lot of experience in playing coop mission in BIS games beginning from O
 ### Roles
 To implement a roleplay-like feeling a role system should not be missed in action. Therefore roles will define the core capabilities of every character. An engineer is able to defuse explosives like IEDs and such. The DMR will have the best aiming skill when it comes to scoped weapons. Having a medic in your squad will raise the chances of survival for everyone.
 ### Perks
-Besides having a specific role your character can still evolve into a special skillset. For instance there will be perks that increase the stamina of a character so he is more capable in flanking enemy units and therefore should be mastering assault weapons.
+Even while having a specific role your character can still evolve into a special skillset. For instance there will be perks that increase the stamina of a character so he is more capable in flanking enemy units and therefore should be mastering assault weapons.
 ### Persistence
 Characters will be available over many server instances. Progress in character development will be saved in the CoopR-HQ and distributed to all servers running the CoopR mod. You also can visit your character state in the CoopR HQ webapp or mobile app.
 
