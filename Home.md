@@ -8,4 +8,5 @@ Here you will find informations about how to setup a Deployed RPG mission, how t
 * Coming Features
 * How to play
 * How to setup (_not before v1.2_)
+* Development
 
