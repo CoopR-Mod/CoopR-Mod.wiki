@@ -4,7 +4,7 @@ Here you will find informations about how to setup a Deployed RPG mission, how t
 ***
 
 ## Table of contents
-* Features
+* [The Idea](the-idea.md)
 * Coming Features
 * How to play
 * How to setup (_not before v1.2_)
