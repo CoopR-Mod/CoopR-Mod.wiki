@@ -9,13 +9,12 @@ To implement a roleplay-like feeling a role system should not be missed in actio
 Even while having a specific role your character can still evolve into a special skillset. For instance there will be perks that increase the stamina of a character so he is more capable in flanking enemy units and therefore should be mastering assault weapons.
 ### Persistence
 Characters will be available over many server instances. Progress in character development will be saved in the CoopR-HQ and distributed to all servers running the CoopR mod. You also can visit your character state in the CoopR HQ webapp or mobile app.
-
 ## Campaign State / Dynamic Combat
 Based on the awesome ALiVE mod http://alivemod.com/ CoopR brings a continuous combat situation. Players should always feel like they act within an active and living warzone. CoopR tries to wrap fully around ALiVE without changing any of its features and therefore stay compatible with ALiVE updates in the future. The state of those campaign should never end for the sake of a server restart. The campaign state will be persisted and should run over weeks.
-
 ## Squad vs. Squad
 Besides being coop-centred the _squad vs. squad_ component will be very important. While each side has the goal to support their AI to win the campaign there is always the chance to encounter hostile squad throughout the missions. SvsS tasks will enforce players to sabotage, interrupt and eliminate enemy squad activities on the whole campaign.
-
 ## Military Management
 One gameplay goal is to provide a heap of meta tasks besides marching to the frontline. As a commander you need to take care of your squads equipment all the time. For instance if you order two boxes of 7.62mm ammo these might only last for two missions. You need to request new ammo or other equipment every now and then. Be sure to use your resources wisely since you can not requests what you want and sometimes there might be a shortage of specific items.
+### Squad Leader
+The role of a squad leader brings a big amount of responsibilities. He is the one who accepts tasks from commanders, defines mission equipment and requests new supplies on a weekly base and puts together his squad members. Players should think twice before voting for their squad leader because the success of the squad is dependend on the squad leaders motivation to manage the team.
 
