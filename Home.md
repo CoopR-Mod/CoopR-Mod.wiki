@@ -5,7 +5,7 @@ Here you will find informations about what CoopR Mod is, how to setup a CoopR mi
 
 ## Table of contents
 * [The Idea](https://github.com/Deployed-RPG/Deployed-Altis-Mission/wiki/The-Idea)
-* Coming Features
+* [Concepts](https://github.com/Deployed-RPG/Deployed-Altis-Mission/wiki/Concepts)
 * How to play
 * How to setup (_not before v1.2_)
 * Development
