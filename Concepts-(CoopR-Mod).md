@@ -1,3 +1,5 @@
+# Preface
+The following concepts were roughly defined at the beginning of the development of CoopR Mod but evolved into full concepts towards the release of v1.0.
 ## Roleplay
 ### Reputation (RPT) - _Work in Progress_
 Characters can receive reputation points for eliminating enemy units, vehicles, etc. Completing missions will give a fair amount of reputation points as well. In the future different actions, for instance giving an allied unit medical aid and such will add to the reputation system of the character as well.
