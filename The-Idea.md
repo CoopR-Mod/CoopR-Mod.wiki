@@ -1,4 +1,4 @@
-# The Idea
+# Preface
 _CoopR Mod_ is made for coop squads in the first place. The ultimate goal is to provide a progressive gameplay throughout a campaign. Core elements of this project are the _development of roleplay-alike characters_, a _persisted campaign state_, a _dynamic combat situation_, _squad vs squad_ and a _military management simulation_. Please read the following to understand the details of these gameplay concepts.
 
 ## Character Development - Roleplay!
