@@ -10,7 +10,7 @@ Even while having a specific role your character can still evolve into a special
 ### Persistence
 Characters will be available over many server instances. Progress in character development will be saved in the CoopR-HQ and distributed to all servers running the CoopR mod. You also can visit your character state in the CoopR HQ webapp or mobile app.
 ## Campaign State / Dynamic Combat
-Based on the awesome ALiVE mod http://alivemod.com/ CoopR brings a continuous combat situation. Players should always feel like they act within an active and living warzone. CoopR tries to wrap fully around ALiVE without changing any of its features and therefore stay compatible with ALiVE updates in the future. The state of those campaign should never end for the sake of a server restart. The campaign state will be persisted and should run over weeks.
+In addition with the awesome ALiVE mod http://alivemod.com/ CoopR can an ongoing deployment simulation. Players should always feel like they act within an active and living warzone. CoopR tries to wrap fully around ALiVE without changing any of its features and therefore stay compatible with ALiVE updates in the future. The state of those campaign should never end for the sake of a server restart. The campaign state will be persisted and should run over weeks.
 ## Squad vs. Squad
 Besides being coop-centred the _squad vs. squad_ component will be very important. While each side has the goal to support their AI to win the campaign there is always the chance to encounter hostile squad throughout the missions. SvsS tasks will enforce players to sabotage, interrupt and eliminate enemy squad activities on the whole campaign.
 ## Military Management
