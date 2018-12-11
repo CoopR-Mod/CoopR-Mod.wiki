@@ -1,6 +1,8 @@
 # Preface
 The following concepts were roughly defined at the beginning of the development of CoopR Mod but evolved into full concepts towards the release of v1.0.
 
+Please mind that these concepts are definitions for the officla CoopR-Servers that are based on the ALiVE and ACE3 mods.
+
 # Concepts
 ## Player vs. Enviroment (PvE)
 ## Support Main Force
