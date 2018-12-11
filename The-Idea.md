@@ -16,5 +16,5 @@ Besides being coop-centred the _squad vs. squad_ component will be very importan
 ## Military Management
 One gameplay goal is to provide a heap of meta tasks besides marching to the frontline. As a commander you need to take care of your squads equipment all the time. For instance if you order two boxes of 7.62mm ammo these might only last for two missions. You need to request new ammo or other equipment every now and then. Be sure to use your resources wisely since you can not requests what you want and sometimes there might be a shortage of specific items.
 ### Squad Leader
-The role of a squad leader brings a big amount of responsibilities. He is the one who accepts tasks from commanders, defines mission equipment and requests new supplies on a weekly base and puts together his squad members. Players should think twice before voting for their squad leader because the success of the squad is dependend on the squad leaders motivation to manage the team.
+The role of a squad leader brings a big amount of responsibilities. He is the one who accepts tasks from commanders, defines mission equipment and requests new supplies on a weekly base and puts together his squad members. Players should think twice before voting for their squad leader because the success of the squad is depending on the squad leaders motivation to manage the team.
 
