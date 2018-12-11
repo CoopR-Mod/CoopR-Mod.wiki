@@ -1,6 +1,6 @@
-### Welcome to the CoopR-Altis wiki!
+### Welcome to the CoopR-Mod wiki!
 
-Here you will find informations about what CoopR Mod is, how to setup a CoopR mission for Altis, how to play it and what the actual and future features are.
+Here you will find informations about what CoopR Mod is, how to setup a CoopR mission, how to play it and what the actual and future features will be.
 ***
 
 ## Table of contents
