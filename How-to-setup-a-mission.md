@@ -9,7 +9,7 @@ First of all you need to place the `HQ Module`. This is the main module and ther
 ### Configuration
 
 | Parameter | Type| Description  |
-| ------------- |:-------------:| -----:|
+| ------------- |:-------------:| :-----|
 | Side| Combobox | The side this HQ is fighting for |
 | Faction| String      | The faction this HQ is operating for. This setup is important for support assets and vehicles.|
 | Reputation per enemy (infantry)| Number | The amount of reputation gained by every eliminiation of enemy infantry |
