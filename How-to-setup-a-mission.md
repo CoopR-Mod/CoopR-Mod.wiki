@@ -15,5 +15,7 @@ The side this HQ is fighting for
 **Faction**
 
 The faction this HQ is operating for. This setup is important for support assets and vehicles.
-Reputation per enemy (infantry)
-Wounded in Action malus multiplier
+
+**Reputation per enemy (infantry)**
+
+**Wounded in Action malus multiplier**
