@@ -12,7 +12,6 @@ First of all you need to place the `HQ Module`. This is the main module and ther
 | ------------- |:-------------:| -----:|
 | Side| Combobox | The side this HQ is fighting for |
 | Faction| String      | The faction this HQ is operating for. This setup is important for support assets and vehicles.|
-| Side| Combobox | The side this HQ is fighting for |
 | Reputation per enemy (infantry)| Number | The side this HQ is fighting for |
 | Wounded in Action malus multiplier| Number | The side this HQ is fighting for |
 
