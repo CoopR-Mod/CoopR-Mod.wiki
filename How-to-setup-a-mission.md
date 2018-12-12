@@ -8,9 +8,12 @@ Please note that every module is always subject to change and might get replaced
 First of all you need to place the `HQ Module`. This is the main module and therefore is mandatory.
 ### Configuration
 
-`Side`
+**Side**
 
+The side this HQ is fighting for 
 
-Faction
+**Faction**
+
+The faction this HQ is operating for. This setup is important for support assets and vehicles.
 Reputation per enemy (infantry)
 Wounded in Action malus multiplier
