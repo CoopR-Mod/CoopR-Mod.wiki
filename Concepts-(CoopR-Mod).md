@@ -1,6 +1,7 @@
 # Preface
 The following concepts were roughly defined at the beginning of the development of CoopR Mod but evolved into full concepts towards the release of v1.0.
-## Roleplay
+## Character
+When joining a CoopR mission the first thing you'll see is the character selection menu. Here you can choose a role and a name for your specific character.
 ### Reputation (RPT) - _Work in Progress_
 Characters can receive reputation points for eliminating enemy units, vehicles, etc. Completing missions will give a fair amount of reputation points as well. In the future different actions, for instance giving an allied unit medical aid and such will add to the reputation system of the character as well.
 Important to note is that a character will only receive the full amount of reputation points when he completes a mission. Completing missions is defined by reporting After Action Reports (AAR) to the HQ Commander NPC unit. When a character is not able to survive throughout a mission he will still receive 1/5 of the total amount of temporary reputation.
@@ -8,3 +9,5 @@ Important to note is that a character will only receive the full amount of reput
 Whilst on a mission a character will achieve temporary reputation points. These will stay as long as the character is alive. When the character is Wounded in Action (WIA) he will lose his TRPT amount where 1/5 will be converted into RPT. Completing a mission through an AAR will convert the full amount of TRPT into RPT.
 ### Wounded in Action (WIA) - _Work in Progress_
 When a character is eliminated throughout a mission he will turn into the state of a wounded in action combatant. The player will be redirected to the character screen where he can see the cooldown timer for when the character will be ready to be played again.
+
+## Squad
