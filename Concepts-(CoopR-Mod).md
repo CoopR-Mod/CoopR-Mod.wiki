@@ -14,5 +14,5 @@ When a character is eliminated throughout a mission he will turn into the state 
 ### Priority Rating (PRIO) - _Work in Progress_
 A squad needs resources like ammunition, weaponsystems and vehicles. These can be requested by the High Commands supply service. The amount of PRIO determines what kind of weapons you are allowed to received and the time to delivery. A squad that fails 3/4 of their missions or constantly loses their vehicles in combat will have a low PRIO rating and therefore has no chance to receive high tech equipment like drones or APCs.
 
-## Supply and Resources - _Work in Progress_
+## Supply and Resources
 The squadleader/groupleader has the option to request supplies for future missions through a communication device. When requesting the PRIO of a squad is evaluated and therefore requests are approved or denied. A supply transport will spawn after a configurable delivery time and move to the specific dropoff position. The squads job is to unload the vehicle and store the resources in their squad stashes.
