@@ -11,3 +11,6 @@ Whilst on a mission a character will achieve temporary reputation points. These 
 When a character is eliminated throughout a mission he will turn into the state of a wounded in action combatant. The player will be redirected to the character screen where he can see the cooldown timer for when the character will be ready to be played again.
 
 ## Squad
+### Priority Rating (PRIO) - _Work in Progress_
+A squad needs resources like ammunition, weaponsystems and vehicles. These can be requested by the High Commands supply service. The amount of PRIO determines what kind of weapons you are allowed to received and the time to delivery. A squad that fails 3/4 of their missions or constantly loses their vehicles in combat will have a low PRIO rating and therefore has no chance to receive high tech equipment like drones or APCs.
+
