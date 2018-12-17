@@ -22,7 +22,7 @@ The squadleader/groupleader has the option to request supplies for future missio
 | Type| Description  |
 | ------------- |:-------------|
 | Ammunition| Ammo resources for different weapon types (the squad has access to)|
-| Equipment| Everything from mines to other special equipments important for a mission (go get ACE3!)|
+| Equipment| Everything from mines to other special equipments important for a mission (like the [ACE3 Stuff](https://ace3mod.com/wiki/class-names.html))|
 | Nourishment| If your mission takes longer than a day it is crucial to have the right amount of food and water with you |
 
 ## Squad vs. Squad
