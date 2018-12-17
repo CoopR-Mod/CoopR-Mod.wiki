@@ -3,7 +3,7 @@ The mission setup is completly done with editor modules. There might be a lot of
 
 Please note that every module is always subject to change and might get replaced or removed
 
-## Setup
+## Setup (Work in Progress - could change every day until v1.0)
 ### HQ Module
 First of all you need to place the `HQ Module`. This is the main module and therefore is mandatory.
 ### Configuration
