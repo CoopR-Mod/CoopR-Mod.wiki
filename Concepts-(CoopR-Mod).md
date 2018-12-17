@@ -16,3 +16,10 @@ A squad needs resources like ammunition, weaponsystems and vehicles. These can b
 
 ## Resources & Supplement
 The squadleader/groupleader has the option to request supplies for future missions through a communication device. When requesting the PRIO of a squad is evaluated and therefore requests are approved or denied. A supply transport will spawn after a configurable delivery time and move to the specific dropoff position. The squads job is to unload the vehicle and store the resources in their squad stashes.
+
+Planned resources:
+
+| Type| Description  |
+| ------------- |:-------------|
+| Ammunition| Ammo resources for different weapon types (the squad has access to)|
+| Equipment| Everything from mines to other special equipments important for a mission (go get ACE3!)|
