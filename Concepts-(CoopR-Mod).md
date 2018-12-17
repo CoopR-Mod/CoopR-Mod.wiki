@@ -23,3 +23,4 @@ Planned resources:
 | ------------- |:-------------|
 | Ammunition| Ammo resources for different weapon types (the squad has access to)|
 | Equipment| Everything from mines to other special equipments important for a mission (go get ACE3!)|
+| Nourishments| If your mission takes longer than a day it is crucial to have the right amount of food and water with you |
