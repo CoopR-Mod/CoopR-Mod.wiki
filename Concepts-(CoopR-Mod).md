@@ -35,3 +35,5 @@ When joining the AF side you will spawn into the forward operation base after cr
 The main different for the insurgents side is that they do not have a fixed base. They need to define a building as "ammo and weapon stash". That makes this building a persistent deposit for weapons and equipment. The flexibility in defining a stash comes with the withdraw of being extremly vulnerable. If discovered - the stash can be easily destroyed by the _Armed Forces_. Insurgents players blend very well into the civilian population and if not behaving suspiciously AI players or AI will not discover you.
 ## Intelligence & Informations
 The main part of Squad vs. Squad gameplay is to figure out where the enemy player units are. Disabling player structures or characters is the best way to throttle down their campaign progress. Therefore some mechanics are being implemented to enforce this type of gameplay
+### Documents (Armed Forces only)
+The AF side should have a chance to find/loot documents when fighting AI or player enemy units. These documents can then be given to the Intelligence NPC and 
