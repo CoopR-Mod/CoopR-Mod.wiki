@@ -24,3 +24,8 @@ The squadleader/groupleader has the option to request supplies for future missio
 | Ammunition| Ammo resources for different weapon types (the squad has access to)|
 | Equipment| Everything from mines to other special equipments important for a mission (go get ACE3!)|
 | Nourishment| If your mission takes longer than a day it is crucial to have the right amount of food and water with you |
+
+## Squad vs. Squad
+Squads can be confronted with other enemy player squads. These events might not occure very often in the normal mission based gameplay since the battlefield is huge and the other enemy players might be deployed on the other end of the map. But still there is a huge thrill in every contact because it might happen there are enemy players among the hostiles.
+### Insurgents vs. Armed Forces
+
