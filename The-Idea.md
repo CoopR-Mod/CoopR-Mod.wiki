@@ -8,7 +8,7 @@ To implement a roleplay-like feeling a role system should not be missed in actio
 ### Perks
 Even while having a specific role your character can still evolve into a special skillset. For instance there will be perks that increase the stamina of a character so he is more capable in flanking enemy units and therefore should be mastering assault weapons.
 ### Persistence
-Characters will be available over many server instances. Progress in character development will be saved in the CoopR-HQ and distributed to all servers running the CoopR mod. You also can visit your character state in the CoopR HQ webapp or mobile app.
+Your characters will be available over many server instances. Progress in character development will be saved in the CoopR-HQ and distributed to all servers running the CoopR mod. You also can visit your character state in the CoopR HQ webapp or mobile app.
 ## Campaign State / Dynamic Combat
 In addition with the awesome ALiVE mod http://alivemod.com/ CoopR can create an ongoing military deployment simulation. Players should always feel like they act within an active and living warzone. CoopR tries to wrap fully around ALiVE without changing any of its features and therefore stay compatible with ALiVE updates in the future. The state of a campaign should never end for the sake of a server restart. The campaign state will be persisted and should run over weeks. (_Please mind that this only is true for official CoopR-Servers, since they use ALiVE_)
 ## Squad Development
