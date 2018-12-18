@@ -27,13 +27,13 @@ The squadleader/groupleader has the option to request supplies for future missio
 
 ## Squad vs. Squad
 Squads can be confronted with other enemy player squads. These events might not occure very often in the normal mission based gameplay since the battlefield is huge and the other enemy players might be deployed on the other end of the map. But still there is a huge thrill in every contact because it might happen there are enemy players among the hostiles.
-### Insurgents vs. Armed Forces
-The players can choose between joining the _Insurgents _or the _Armed Forces_ side. Both differ completly in gameplay mechanics. The following will describe each unique experiences.
-### Armed Forces
-When joining the AF side you will spawn into the forward operation base after creating a new character. Here you have access to the armory and your squads resources. The Commander NPC will give away missions/tasks and the Intelligence NPC is providing informations about enemy (player and AI) movement and positions. Also there is a supplement area where supply transport vehicles will arrive at and the players have to unload the delivered resources. This whole base setup is fixed. There base can not be moved to another location. This makes it vulnerable to enemy special ops. A CoopR mission maker should therefore have a balanced setup to have enough patrols and garrison to keep the base safe. 
+### Insurgents vs. Conventional Forces
+The players can choose between joining the _Insurgents _or the _Convetional Forces_ side. Both differ completly in gameplay mechanics. The following will describe each unique experiences.
+### Conventional Forces
+When joining the Conventional Forces side you will spawn into the forward operation base after creating a new character. Here you have access to the armory and your squads resources. The Commander NPC will give away missions/tasks and the Intelligence NPC is providing informations about enemy (player and AI) movement and positions. Also there is a supplement area where supply transport vehicles will arrive at and the players have to unload the delivered resources. This whole base setup is fixed. There base can not be moved to another location. This makes it vulnerable to enemy special ops. A CoopR mission maker should therefore have a balanced setup to have enough patrols and garrison to keep the base safe. 
 ### Insurgents
-The main different for the insurgents side is that they do not have a fixed base. They need to define a building as "ammo and weapon stash". That makes this building a persistent deposit for weapons and equipment. The flexibility in defining a stash comes with the withdraw of being extremly vulnerable. If discovered - the stash can be easily destroyed by the _Armed Forces_. Insurgents players blend very well into the civilian population and if not behaving suspiciously AI players or AI will not discover you.
+The main different for the insurgents side is that they do not have a fixed base. They need to define a building as "ammo and weapon stash". That makes this building a persistent deposit for weapons and equipment. The flexibility in defining a stash comes with the withdraw of being extremly vulnerable. If discovered - the stash can be easily destroyed by the _Conventional Forces_. Insurgents players blend very well into the civilian population and if not behaving suspiciously AI players or AI will not discover you.
 ## Intelligence & Informations
 The main part of Squad vs. Squad gameplay is to figure out where the enemy player units are. Disabling player structures or characters is the best way to throttle down their campaign progress. Therefore some mechanics are being implemented to enforce this type of gameplay
-### Documents (Armed Forces only)
-The AF side should have a chance to find/loot documents when fighting AI or player enemy units. These documents can then be given to the Intelligence NPC and 
+### Documents (Conventional Forces only)
+The Conventional Forces side should have a chance to find/loot documents when fighting AI or player enemy units. These documents can then be given to the Intelligence NPC and 
