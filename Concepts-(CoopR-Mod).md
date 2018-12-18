@@ -36,6 +36,6 @@ The main different for the insurgents side is that they do not have a fixed base
 ## Intelligence & Informations
 The main part of Squad vs. Squad gameplay is to figure out where the enemy player units are. Disabling player structures or characters is the best way to throttle down their campaign progress. Therefore some mechanics are being implemented to enforce this type of gameplay
 ### Documents (Conventional Forces only)
-The Conventional Forces side should have a chance to find/loot documents when fighting AI or player enemy units. These documents can then be given to the Intelligence NPC and 
+The Conventional Forces side will have a chance to find/loot documents when fighting AI or player enemy units. These documents can then be given to the Intelligence Officer NPC and analyzed. When enough documents are brought to the Intelligence Officer NPC enemy positions will be revealed. For instance the position of the insurgents ammo stash might be located roughly. To narrow down the location on the ammo stash you have to deliver even more intelligence informations. Meanwhile the insurgents always have the chance to move their ammo stash which will result in a reset of the location indicator. In summary the insurgents have to constantly move their positions to avoid being discovered. The conventionals therefore have to "farm" intelligence items as fast as they can to delay the progress of insurgents players.
 ## Vehicle Pool
 _wip_
