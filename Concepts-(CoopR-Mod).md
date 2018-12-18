@@ -28,7 +28,7 @@ The squadleader/groupleader has the option to request supplies for future missio
 ## Squad vs. Squad
 Squads can be confronted with other enemy player squads. These events might not occure very often in the normal mission based gameplay since the battlefield is huge and the other enemy players might be deployed on the other end of the map. But still there is a huge thrill in every contact because it might happen there are enemy players among the hostiles.
 ### Insurgents vs. Conventional Forces
-The players can choose between joining the _Insurgents _or the _Convetional Forces_ side. Both differ completly in gameplay mechanics. The following will describe each unique experiences.
+The players can choose between joining the _Insurgents_ or the _Conventional Forces_ side. Both differ completly in gameplay mechanics. The following will describe each unique experiences.
 ### Conventional Forces
 When joining the Conventional Forces side you will spawn into the forward operation base after creating a new character. Here you have access to the armory and your squads resources. The Commander NPC will give away missions/tasks and the Intelligence NPC is providing informations about enemy (player and AI) movement and positions. Also there is a supplement area where supply transport vehicles will arrive at and the players have to unload the delivered resources. This whole base setup is fixed. There base can not be moved to another location. This makes it vulnerable to enemy special ops. A CoopR mission maker should therefore have a balanced setup to have enough patrols and garrison to keep the base safe. 
 ### Insurgents
