@@ -8,7 +8,7 @@ Important to note is that a character will only receive the full amount of reput
 ### Temporary Reputation (TRPT) - _Work in Progress_
 Whilst on a mission a character will achieve temporary reputation points. These will stay as long as the character is alive. When the character is Wounded in Action (WIA) he will lose his TRPT amount where 1/5 will be converted into RPT. Completing a mission through an AAR will convert the full amount of TRPT into RPT.
 ### Wounded in Action (WIA) - _Work in Progress_
-When a character is eliminated throughout a mission he will turn into the state of a wounded in action combatant. The player will be redirected to the character screen where he can see the cooldown timer for when the character will be ready to be played again.
+When a character is eliminated throughout a mission he will turn into the state of a wounded in action combatant. The player will be redirected to the character selection screen where he can see the cooldown timer for when the character will be ready to be played again.
 
 ## Squad
 ### Priority Rating (PRIO) - _Work in Progress_
