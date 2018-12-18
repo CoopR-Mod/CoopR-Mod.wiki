@@ -37,3 +37,5 @@ The main different for the insurgents side is that they do not have a fixed base
 The main part of Squad vs. Squad gameplay is to figure out where the enemy player units are. Disabling player structures or characters is the best way to throttle down their campaign progress. Therefore some mechanics are being implemented to enforce this type of gameplay
 ### Documents (Conventional Forces only)
 The Conventional Forces side should have a chance to find/loot documents when fighting AI or player enemy units. These documents can then be given to the Intelligence NPC and 
+## Vehicle Pool
+_wip_
