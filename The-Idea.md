@@ -1,7 +1,7 @@
 # Preface
 _CoopR Mod_ is made for coop squads in the first place. The ultimate goal is to provide a progressive gameplay throughout a campaign. Core elements of this project are the _development of roleplay-alike characters_, a _persisted campaign state_, a _dynamic combat situation_, _squad vs squad_ and a _military management simulation_. Please read the following to understand the idea of the mod. To see detailed concepts that are planned to turned into features adapting these ideas please check out the [CoopR-Mod Concepts](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Concepts-(CoopR-Mod)).
 
-## Character Development - Roleplay!
+## Character Development
 Having a lot of experience in playing coop mission in BIS games beginning from Operation Flashpoint up to Armed Assault 3 it often felt like starting a story of a soldier temporarily and losing his lore after the mission succeeded or failed. With _CoopR_ your soldiers should feel unique and precious. You create a character, develop his abilities and gather this equipment over time. Persisted in a database you should never lose your combat alter ego. Still there are discussions about permadeath for specific cases or at least heavy penalties when acting too naive on the battlefield.
 ### Roles
 To implement a roleplay-like feeling a role system should not be missed in action. Therefore roles will define the core capabilities of every character. An engineer is able to defuse explosives like IEDs and such. The DMR will have the best aiming skill when it comes to scoped weapons. Having a medic in your squad will raise the chances of survival for everyone.
@@ -11,6 +11,8 @@ Even while having a specific role your character can still evolve into a special
 Characters will be available over many server instances. Progress in character development will be saved in the CoopR-HQ and distributed to all servers running the CoopR mod. You also can visit your character state in the CoopR HQ webapp or mobile app.
 ## Campaign State / Dynamic Combat
 In addition with the awesome ALiVE mod http://alivemod.com/ CoopR can create an ongoing military deployment simulation. Players should always feel like they act within an active and living warzone. CoopR tries to wrap fully around ALiVE without changing any of its features and therefore stay compatible with ALiVE updates in the future. The state of a campaign should never end for the sake of a server restart. The campaign state will be persisted and should run over weeks. (_Please mind that this only is true for official CoopR-Servers, since they use ALiVE_)
+## Squad Development
+As already mentioned - CoopR is aimed to enhance squad based gameplay. Therefore there will be a lot RPG centric development around squads. Players can join squads and squads themselves will have their own equipment assigned and specific attributes that will resemble the experience a squad has gained in the whole of the CoopR Environment.
 ## Squad vs. Environment
 The main enemy is AI. In a classical coop missions style you will receive missions to destroy enemy strongholds or ambush AI patrols. All of this is nothing new for tested Arma 3 players but through the roleplay aspect every elimination of an enemy unit will raise your characters reputation and the squads legacy and therefore is a step into your roleplay development. Besides just giving "points" AI enemies will also drop specific items to enhance the gameplay experience even more.
 ## Squad vs. Squad
