@@ -1,6 +1,12 @@
 # Preface
 This chapter will describe everything you need to know to start developing and therefore contributing to the CoopR Mod project.
 
+## Setup locally
+This chapter will guide you through the way how you can set up CoopR and make it development ready.
+### Clone it
+
+
+
 ## Addons
 Listed are all addons separated by different concerns and responsibilities. There are two categories of addons; **system** and **gameplay** that differ between the mods base systematics and the gameplay features being added.
 ### Core (System)
