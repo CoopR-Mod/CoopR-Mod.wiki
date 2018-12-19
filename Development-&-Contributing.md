@@ -6,7 +6,7 @@ This chapter will guide you in how to set up CoopR and make it development ready
 ### Clone Mod Source
 First of all you have to download the mod source files and it's tooling. Therefore simply clone the repository via git.
 ### Setup Directories
-To develop a unpacked mod you have to do several steps. For this mod these steps are the following:
+To develop an unpacked mod you have to do several steps. For this mod these steps are the following:
 1. Create a folder path matching the path structure defined in i.e: [$PBOPREFIX$](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/%24PBOPREFIX%24)
 
 ## Addons
