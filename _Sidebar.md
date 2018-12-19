@@ -6,4 +6,4 @@
 * How to play 
 * [Development & Contributing](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Development-&-Contributing)
   - [Addons](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Development-&-Contributing#addons)
-  - Contribution Guidelines
+  - [Contributing Guidelines](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Development-&-Contributing#contributing-guidelines)
