@@ -40,3 +40,6 @@ Please note we have a code of conduct, please follow it in all your interactions
 * Push your feature branch
 * Create a pull request -> `development`
 * Await review and communicate
+
+### Code of Conduct
+[Code of Conduct here](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/CONTRIBUTING.md#code-of-conduct)
