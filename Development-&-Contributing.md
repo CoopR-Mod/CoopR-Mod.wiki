@@ -10,5 +10,5 @@ Core gameplay aspects are also placed here unless they do not own a scope that g
 This addon is a bit special. Here defined functions that are actually duplicates to the ones defined in the other addons. Why is that? The integration addon holds functions that call functionality from other mods like ACE3 or ALiVE. To integrate those functions into CoopR mod some things need to be done. As a mission author you have to define the **Integration Module** into your editor. Then you choose what foreign mods you want to integrate. The integration addons logic will then run *last* after all other addons have run. It is going to *override* functions that should be replaced with the counterpart that holds the integration script logic.
 
 **Example**:
-Addon *core* has a function called `coopr_fnc_addPlayerActions`. Without the *integration* addon defined (no *Integration Module* placed in the editor)
+Addon *core* has a function called `coopr_fnc_addPlayerActions`. Without the *integration* addon defined (no *Integration Module* placed in the editor) the functionality of *core* will be called. If the *integration* addon has a function with the **same** name *and* the module is placed in the editor - then the integration module will override (recompile) with it's own function and therefore replacing the function defined by *core*.
 
