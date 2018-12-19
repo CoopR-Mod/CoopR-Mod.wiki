@@ -10,4 +10,4 @@ All official CoopR-Servers will run with ALiVE and ACE3 at its core. Depending o
 * [Concepts for CoopR-Servers](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Concepts-(CoopR-Server))
 * [How to setup a mission](https://github.com/CoopR-Mod/CoopR-Mod/wiki/How-to-setup-a-mission)
 * How to play 
-* Development/Contributing
+* [Development & Contributing](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Development-&-Contributing)
