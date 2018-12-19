@@ -1,7 +1,7 @@
 # Preface
 This chapter will describe everything you need to know to start developing and therefore contributing to the CoopR Mod project.
 
-## Setup locally
+## Local Development Setup
 This chapter will guide you through the way how you can set up CoopR and make it development ready.
 ### Clone it
 
