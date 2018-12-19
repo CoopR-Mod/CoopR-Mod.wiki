@@ -18,4 +18,4 @@ Players joining a CoopR mission will be redirect to the lobby where they can man
 ### Armory (Gameplay)
 A collection of functions that handles the armory user interface interaction and how the mission makers can create the contents of the armory.
 ### Intelligence (Gameplay)
-All functionality to have players gather intelligence informations (see [Intelligence & Informations](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Concepts-(CoopR-Mod)#intelligence--informations) for details)
+All functionality that enables players to gather intelligence information (see [Intelligence & Informations](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Concepts-(CoopR-Mod)#intelligence--informations) for details) and deliver it to the intelligence officer NPC. These functions will handle everything from simply dropping intel items on elimination of units to marking the enemy positions on the map when enough intel information is collected.
