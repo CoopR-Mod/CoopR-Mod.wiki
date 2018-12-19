@@ -35,7 +35,7 @@ Please note we have a code of conduct, please follow it in all your interactions
 * Pull the actual state of the ``development`` branch
 * Create a feature branch by this convention: ``feature/<short_description>``
 * *Do stuff*
-* Commit messages **need** to be defined following [conventional commits](https://www.conventionalcommits.org/en/v1.0.0-beta.2/#specification)
+* Commit messages **need** to be written as [conventional commits](https://www.conventionalcommits.org/en/v1.0.0-beta.2/#specification)
 (example: `feat(reputation): add logic to determine current reputation`)
 * Push your feature branch
 * Create a pull request -> `development`
