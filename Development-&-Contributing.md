@@ -15,4 +15,7 @@ Addon *core* has a function called `coopr_fnc_addPlayerActions`. Without the *in
 Here are all functions defined to persist the player, squad and campaign state to the local database or to the CoopR HQ webservice. Main concern is the conversion of player, squad, etc. state (variables) into a payload to be delivered to the persistence layers. Also calling the CoopR HQ Client extension is done from here.
 ### Lobby(Gameplay)
 Players joining a CoopR mission will be redirect to the lobby where they can manage their characters and select one to play with. Therefore the addon consists of functions that are mostly handling user interface events. But besides these functions the lobby addon also defines functions to logout a character from a running mission and all the fetching calls agains the persistence layers which makes it dependent on it.
-
+### Armory (Gameplay)
+A collection of functions that handles the armory user interface interaction and how the mission makers can create the contents of the armory.
+### Intelligence (Gameplay)
+All functionality to have players gather intelligence informations (see [Intelligence & Informations](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Concepts-(CoopR-Mod)#intelligence--informations) for details)
