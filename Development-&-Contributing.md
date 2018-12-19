@@ -13,4 +13,6 @@ This addon is a bit special. Here defined functions that are actually duplicates
 Addon *core* has a function called `coopr_fnc_addPlayerActions`. Without the *integration* addon defined (no *Integration Module* placed in the editor) the functionality of *core* will be called. If the *integration* addon has a function with the **same** name *and* the module is placed in the editor - then the integration module will override (recompile) with it's own function and therefore replacing the function defined by *core*.
 ### Persistence (Gameplay & System)
 Here are all functions defined to persist the player, squad and campaign state to the local database or to the CoopR HQ webservice. Main concern is the conversion of player, squad, etc. state (variables) into a payload to be delivered to the persistence layers. Also calling the CoopR HQ Client extension is done from here.
+### Lobby(Gameplay)
+Players joining a CoopR mission will be redirect to the lobby where they can manage their characters and select one to play with. Therefore the addon consists of functions that are mostly handling user interface events. But besides these functions the lobby addon also defines functions to logout a character from a running mission and all the fetching calls agains the persistence layers which makes it dependent on it.
 
