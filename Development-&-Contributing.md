@@ -21,3 +21,22 @@ A collection of functions that handles the armory user interface interaction and
 All functionality that enables players to gather intelligence information (see [Intelligence & Informations](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Concepts-(CoopR-Mod)#intelligence--informations) for details) and deliver them to the intelligence officer NPC. These functions will handle everything from simply dropping intel items on elimination of units to marking the enemy positions on the map when enough intel information is collected.
 ### Supply (Gameplay)
 Defines all scripts for the supplement features described in [Resources & Supplements](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Concepts-(CoopR-Mod)#resources--supplement) and as rough [idea description](https://github.com/CoopR-Mod/CoopR-Mod/wiki/The-Idea#resources--supplement). This includes dialogs for the supply request menu and logic to determine if a squad/player is able to call for supplies etc. Also the logic for onfield nourishments like water and food is defined in here.
+## Contributing Guidelines
+
+When contributing to this repository, please first discuss the change you wish to make via issue,
+email, or any other method with the owners of this repository before making a change. 
+
+Please note we have a code of conduct, please follow it in all your interactions with the project.
+
+## Pull Request Process
+
+### Git Workflow
+* Checkout the ``development`` branch
+* Pull the actual state of the ``development`` branch
+* Create a feature branch by this convention: ``feature/<short_description>``
+* *Do stuff*
+* Commit messages **need** to be defined following [conventional commits](https://www.conventionalcommits.org/en/v1.0.0-beta.2/#specification)
+(example: `feat(reputation): add logic to determine current reputation`)
+* Push your feature branch
+* Create a pull request -> `development`
+* Await review and communicate
