@@ -1,7 +1,7 @@
 # Preface
 This chapter will describe everything you need to know to start developing and therefore contributing to the CoopR Mod project.
 
-## Local Development Setup
+## Development Setup
 This chapter will guide you in how to set up CoopR and make it development ready.
 ### Clone Mod Source
 First of all you have to download the mod source files and it's tooling. Therefore simply clone the repository via git.
