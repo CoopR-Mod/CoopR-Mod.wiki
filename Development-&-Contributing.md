@@ -8,6 +8,7 @@ First of all you have to download the mod source files and it's tooling. Therefo
 ### Setup Directories (Unpacked / File Patching)
 To develop an unpacked mod you have to do several steps. For this mod these steps are the following:
 1. Create a folder path matching the path structure defined in [$PBOPREFIX$](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/%24PBOPREFIX%24) in your Arma3 root directory. This might look like this in the end: `C:\Program Files\<Steam Stuff>\Arma3\x\coopr\`. `coopr` should reflect the directory you downloaded via `git clone`. To make it simpler right away just do `git clone https://github.com/CoopR-Mod/CoopR-Mod.git C:\Program Files\<Steam Stuff>\Arma3\x\`.
+2. If you managed to do so you should check the [deploy_local.cmd](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/deploy_local.cmd) script (for Windows) if the `modpath` variable in the script is matching the path you have defined for your Arma 3 installation. _Please do not commit these changes ;)_
 
 ## Addons
 Listed are all addons separated by different concerns and responsibilities. There are two categories of addons; **system** and **gameplay** that differ between the mods base systematics and the gameplay features being added.
