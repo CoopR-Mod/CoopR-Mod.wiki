@@ -10,7 +10,8 @@ To develop with the unpacked mod sources you have to do several steps. For this 
 1. Create a folder path matching the path structure defined in [$PBOPREFIX$](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/%24PBOPREFIX%24) in your Arma3 root directory. This might look like this in the end: `C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr`. `coopr` should reflect the directory you downloaded via `git clone`. To make it simpler right away just do `git clone git@github.com:CoopR-Mod/CoopR-Mod.git 'C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr'`.
 2. Now open this recently cloned project with your favorite editor or IDE.
 3. If you managed to do so you should check the [deploy_local.cmd](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/deploy_local.cmd) script (for Windows) if the `modpath` variable in the script is matching the path you have defined for your Arma 3 installation. _Please do not commit these changes ;)_
-4. If you managed to do this as well (then you're way more competent than I am) you can start using [build_deploy_local.cmd](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/build_deploy_local.cmd) (again only Windows) to build the mod and deploy it directly to your mod folder.
+4. If you managed to do this as well (then you're way more competent than I am) you can start using [build_deploy_local.cmd](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/build_deploy_local.cmd) (again only Windows) to build the mod and deploy it directly to your mod folder. Therefore just run `build_deploy_local.cmd` from your CMD while within the root of the mod folder. For me the script results do look like this:
+
 5. When starting Arma 3 now please be sure to have `-filePatching` enabled. More infos [here](https://community.bistudio.com/wiki/Arma_3_Startup_Parameters)
 
 There are two ways to develop the unpacked mod now. You can either make changes right away and recompile the functions ingame or you have to use [build_deploy_local.cmd](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/build_deploy_local.cmd) and restart Arma 3. The latter is only needed when you defined new functions in the **CfgFunctions.hpp** (as far as I know). If the function already exists and just needs some tweaks you can simple edit it in place and recompile it ingame.
@@ -57,3 +58,71 @@ Please note we have a code of conduct, please follow it in all your interactions
 
 ### Code of Conduct
 [Code of Conduct here](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/CONTRIBUTING.md#code-of-conduct)
+
+### References
+## build_deploy_local.cmd result
+```
+C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr>build_deploy_local.cmd
+
+C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr>call build
+
+C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr>SET armake64="tools\armake_w64.exe"
+
+C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr>SET validator="tools\sqf_validator.py"
+
+C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr>SET dest="@CoopR\addons"
+
+C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr>python "tools\sqf_validator.py"
+Validating SQF
+------
+Checked 89 files
+Errors detected: 0
+SQF validation PASSED
+
+C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr>rmdir /Q /S "@CoopR"
+
+C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr>mkdir "@CoopR\addons"
+
+C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr>"tools\armake_w64.exe" build -p addons\persistence "@CoopR\addons"\character.pbo
+
+C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr>"tools\armake_w64.exe" build -p addons\core "@CoopR\addons"\core.pbo
+
+C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr>"tools\armake_w64.exe" build -p addons\armory "@CoopR\addons"\armory.pbo
+
+C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr>"tools\armake_w64.exe" build -p addons\integration "@CoopR\addons"\integration.pbo
+
+C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr>"tools\armake_w64.exe" build -p addons\intelligence "@CoopR\addons"\intelligence.pbo
+
+C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr>"tools\armake_w64.exe" build -p addons\lobby "@CoopR\addons"\lobby.pbo
+
+C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr>"tools\armake_w64.exe" build -p addons\supply "@CoopR\addons"\supply.pbo
+
+C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr>copy mod.cpp @CoopR\mod.cpp
+        1 Datei(en) kopiert.
+
+C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr>mkdir @CoopR\keys
+
+C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr>xcopy /S keys @CoopR\keys
+keys\CoopR.bikey
+1 Datei(en) kopiert
+
+C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr>call deploy_local
+
+C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr>SET modpath="C:\Program Files (x86)\Steam\steamapps\common\Arma 3\!Workshop\@CoopR\"
+
+C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr>SET dest="C:\Program Files (x86)\Steam\steamapps\common\Arma 3\!Workshop\"
+
+C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr>rmdir /Q /S "C:\Program Files (x86)\Steam\steamapps\common\Arma 3\!Workshop\@CoopR\"
+
+C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr>xcopy /E /H "@CoopR" "C:\Program Files (x86)\Steam\steamapps\common\Arma 3\!Workshop\@CoopR\"
+@CoopR\mod.cpp
+@CoopR\addons\armory.pbo
+@CoopR\addons\character.pbo
+@CoopR\addons\core.pbo
+@CoopR\addons\integration.pbo
+@CoopR\addons\intelligence.pbo
+@CoopR\addons\lobby.pbo
+@CoopR\addons\supply.pbo
+@CoopR\keys\CoopR.bikey
+9 Datei(en) kopiert
+```
