@@ -59,8 +59,8 @@ Please note we have a code of conduct, please follow it in all your interactions
 ### Code of Conduct
 [Code of Conduct here](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/CONTRIBUTING.md#code-of-conduct)
 
-### References
-## build_deploy_local.cmd result
+## References
+### build_deploy_local.cmd result
 ```
 C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr>build_deploy_local.cmd
 
