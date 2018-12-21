@@ -17,10 +17,12 @@ To develop with the unpacked mod sources you have to do several steps. For this 
 
 4. Now let's see if ArmA 3 is starting with CoopR-Mod enabled. Use the your favorite launcher and load **@CoopR** as Mod and **@CBA_3** as well. Start ArmA 3 and check if the mod loaded successfully by looking at the bottom of the main menu screen. There should be an icon that shows "CoopR Mod" when hovering over it.
 
-# 2. Develop the feature
+## 2. Develop the feature
 If the validation of the mod load went fine you can start creating the new feature. This feature should do nothing more then adding a new action to the player actions that shows a [hint](https://community.bistudio.com/wiki/hint) popup on the upper right corner.
 
 1. Open the mod project you cloned to the `C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr` (or the one you've customized) path.
+
+2. Now let's say we wanna add a function that adds +5 [Reputation Points](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Concepts-(CoopR-Mod)#reputation-rpt) to a player. First you should figure out to what scope this feature might belong to. CoopR-Mod has a base structure of addons and tries to create a bit of an architecture here. To see all addons and what their responsibility/scope is take a look at [Addons](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Development-%26-Contributing/_edit#addons).
 
 
 x. When starting Arma 3 now please be sure to have `-filePatching` enabled. More infos [here](https://community.bistudio.com/wiki/Arma_3_Startup_Parameters). You can also enable it via the official Arma 3 Launcher. ![abc](https://i.imgur.com/DyXOmed.png)
