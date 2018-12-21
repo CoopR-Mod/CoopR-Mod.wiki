@@ -10,7 +10,7 @@ First of all you have to download the mod source files and it's tooling. Simply 
 ### 1.2 Prerequisite Setup (Unpacked)
 To develop with the unpacked mod sources you have to do several steps. For this mod these steps are the following:
 1. Create a folder path matching the path structure defined in [$PBOPREFIX$](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/%24PBOPREFIX%24) in your Arma3 root directory. This might look like this in the end: `C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr`. `coopr` should reflect the directory you downloaded via `git clone`. To make it simpler right away just do `git clone git@github.com:CoopR-Mod/CoopR-Mod.git 'C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr'`.
-2. Please also download **@CBA_A3** because CoopR-Mod does depend of this addon. Get it here: [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=450814997)
+2. Please also download **@CBA_A3** because CoopR-Mod does depend on this addon. Get it here: [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=450814997)
 ### 1.3 Validate Setup
 1. Now visit the mods source location ergo the directory `C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr`.
 2. If you managed to do so you should check the [deploy_local.cmd](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/deploy_local.cmd) script (for Windows) if the `modpath` variable in the script is matching the path you have defined for your Arma 3 installation. _Please do not commit these changes ;)_
