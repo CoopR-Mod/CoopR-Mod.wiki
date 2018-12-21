@@ -1,7 +1,7 @@
 # Preface
 The following concepts were roughly defined at the beginning of the development of CoopR Mod but evolved into full concepts towards the release of v1.0. Everything listed here is _subject to change_ and _work in progress_
 ## Character
-When joining a CoopR mission the first thing you'll see is the character selection menu. Here you can choose a role and a name for your specific character.
+When joining a CoopR mission the first thing you'll see is the character selection menu. Here you can choose a role and a name for your specific character. Every player (by SteamID) can have up to three different characters. Characters can be removed at any time.
 ### Reputation (RPT)
 Characters can receive reputation points for eliminating enemy units, vehicles, etc. Completing missions will give a fair amount of reputation points as well. In the future different actions, for instance giving an allied unit medical aid and such will add to the reputation system of the character as well.
 Important to note is that a character will only receive the full amount of reputation points when he completes a mission. Completing missions is defined by reporting After Action Reports (AAR) to the Commander NPC unit. When a character is not able to survive throughout a mission he will still receive 1/5 of the total amount of temporary reputation.
