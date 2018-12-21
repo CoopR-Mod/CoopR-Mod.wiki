@@ -1,21 +1,21 @@
 # Preface
-This chapter will describe everything you need to know to start developing and therefore contributing to the CoopR Mod project. To know more about what CoopR is visit [The Idea](https://github.com/CoopR-Mod/CoopR-Mod/wiki/The-Idea).
+This chapter will describe everything you need to know to start developing and contributing to the CoopR Mod project. To know more about what CoopR is visit [The Idea](https://github.com/CoopR-Mod/CoopR-Mod/wiki/The-Idea).
 
 # How to add a new feature
 If you are keen to help out the mods development then this guide will tell you how to add a new feature or fix an existing bug. This will help you step by step and by example how to add a new feature to CoopR Mod. Please consider that this example feature is only for tutorial purpose and may not make much sense ;)
 ## 1. Development Setup
 First of all you need to checkout the mods source files in order to do changes on it at all. Therefore please follow the next chapters.
 ### 1.1 Clone Mod Source
-First of all you have to download the mod source files and it's tooling. Therefore simply clone the repository via git.
+First of all you have to download the mod source files and it's tooling. Simply clone the repository via git.
 ### 1.2 Setup Directories (Unpacked)
 To develop with the unpacked mod sources you have to do several steps. For this mod these steps are the following:
 1. Create a folder path matching the path structure defined in [$PBOPREFIX$](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/%24PBOPREFIX%24) in your Arma3 root directory. This might look like this in the end: `C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr`. `coopr` should reflect the directory you downloaded via `git clone`. To make it simpler right away just do `git clone git@github.com:CoopR-Mod/CoopR-Mod.git 'C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr'`.
 ### 1.3 Validate Setup
 1. Now visit the mods source location ergo the directory `C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr`.
 2. If you managed to do so you should check the [deploy_local.cmd](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/deploy_local.cmd) script (for Windows) if the `modpath` variable in the script is matching the path you have defined for your Arma 3 installation. _Please do not commit these changes ;)_
-3. If you managed to do this as well (then you're way more competent than I am) you can start using [build_deploy_local.cmd](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/build_deploy_local.cmd) (again only Windows) to build the mod and deploy it directly to your mod folder. Therefore just run `build_deploy_local.cmd` from your CMD while within the root of the mod folder. The output of the build and deploy script should look like this: [build_deploy_local.cmd output](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Development-&-Contributing#build_deploy_localcmd-output)
+3. If you managed to do this as well (then you're way more competent than I am) you can start using [build_deploy_local.cmd](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/build_deploy_local.cmd) (again only Windows) to build the mod and deploy it directly to your mod folder. Now just run `build_deploy_local.cmd` from your CMD while within the root of the mod folder. The output of the build and deploy script should look like this: [build_deploy_local.cmd output](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Development-&-Contributing#build_deploy_localcmd-output)
 
-4. Now let's see if ArmA 3 is starting with CoopR-Mod enabled. Therefore use the your favorite launcher and load **@CoopR** as Mod and **@CBA_3** as well. Start ArmA 3 and check if the mod loaded successfully by looking at the bottom of the main menu screen. There should be an icon that shows "CoopR Mod" when hovering over it.
+4. Now let's see if ArmA 3 is starting with CoopR-Mod enabled. Use the your favorite launcher and load **@CoopR** as Mod and **@CBA_3** as well. Start ArmA 3 and check if the mod loaded successfully by looking at the bottom of the main menu screen. There should be an icon that shows "CoopR Mod" when hovering over it.
 
 ## 1.3 Develop the feature
 If the validation of the mod load went fine you can start creating the new feature. This feature should do nothing more then adding a new action to the player actions that shows a [hint](https://community.bistudio.com/wiki/hint) popup on the upper right corner.
@@ -40,7 +40,7 @@ Addon *core* has a function called `coopr_fnc_addPlayerActions`. Without the *in
 ### Persistence (Gameplay & System)
 Here are all functions defined to persist the player, squad and campaign state to the local database or to the CoopR HQ webservice. Main concern is the conversion of player, squad, etc. state (variables) into a payload to be delivered to the persistence layers. Also calling the CoopR HQ Client extension is done from here.
 ### Lobby(Gameplay)
-Players joining a CoopR mission will be redirect to the lobby where they can manage their characters and select one to play with. Therefore the addon consists of functions that are mostly handling user interface events. But besides these functions the lobby addon also defines functions to logout a character from a running mission and all the fetching calls agains the persistence layers which makes it dependent on it.
+Players joining a CoopR mission will be redirect to the lobby where they can manage their characters and select one to play with. The addon consists of functions that are mostly handling user interface events. But besides these functions the lobby addon also defines functions to logout a character from a running mission and all the fetching calls agains the persistence layers which makes it dependent on it.
 ### Armory (Gameplay)
 A collection of functions that handles the armory user interface interaction and how the mission makers can create the contents of the armory. The scripts also handle any determination of player roles regarding in what equipment they are allowed to received depending on their perk, skillset, etc.
 ### Intelligence (Gameplay)
