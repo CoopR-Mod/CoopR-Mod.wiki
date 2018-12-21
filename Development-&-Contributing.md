@@ -45,9 +45,9 @@ email, or any other method with the owners of this repository before making a ch
 
 Please note we have a code of conduct, please follow it in all your interactions with the project.
 
-# Pull Request Process
+## Pull Request Process
 
-## Git Workflow
+### Git Workflow
 * Checkout the ``development`` branch
 * Pull the actual state of the ``development`` branch
 * Create a feature branch by this convention: ``feature/<short_description>``
@@ -58,7 +58,7 @@ Please note we have a code of conduct, please follow it in all your interactions
 * Create a pull request -> `development`
 * Await review and communicate
 
-## Code of Conduct
+### Code of Conduct
 [Code of Conduct here](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/CONTRIBUTING.md#code-of-conduct)
 
 # References
