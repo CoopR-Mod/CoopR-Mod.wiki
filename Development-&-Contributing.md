@@ -5,16 +5,17 @@ This chapter will describe everything you need to know to start developing and t
 If you are keen to help out the mods development then this guide will tell you how to add a new feature or fix an existing bug. This will help you step by step and by example how to add a new feature to CoopR Mod. Please consider that this example feature is only for tutorial purpose and may not make much sense ;)
 ## 1. Development Setup
 First of all you need to checkout the mods source files in order to do changes on it at all. Therefore please follow the next chapters.
-### Clone Mod Source
+### 1.1 Clone Mod Source
 First of all you have to download the mod source files and it's tooling. Therefore simply clone the repository via git.
-### Setup Directories (Unpacked)
+### 1.2 Setup Directories (Unpacked)
 To develop with the unpacked mod sources you have to do several steps. For this mod these steps are the following:
 1. Create a folder path matching the path structure defined in [$PBOPREFIX$](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/%24PBOPREFIX%24) in your Arma3 root directory. This might look like this in the end: `C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr`. `coopr` should reflect the directory you downloaded via `git clone`. To make it simpler right away just do `git clone git@github.com:CoopR-Mod/CoopR-Mod.git 'C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr'`.
-2. Now open this recently cloned project with your favorite editor or IDE.
-3. If you managed to do so you should check the [deploy_local.cmd](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/deploy_local.cmd) script (for Windows) if the `modpath` variable in the script is matching the path you have defined for your Arma 3 installation. _Please do not commit these changes ;)_
-4. If you managed to do this as well (then you're way more competent than I am) you can start using [build_deploy_local.cmd](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/build_deploy_local.cmd) (again only Windows) to build the mod and deploy it directly to your mod folder. Therefore just run `build_deploy_local.cmd` from your CMD while within the root of the mod folder. The output of the build and deploy script should look like this: [build_deploy_local.cmd output](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Development-&-Contributing#build_deploy_localcmd-output)
+### 1.3 Validate Setup
+1. Now open this recently cloned project with your favorite editor or IDE.
+2. If you managed to do so you should check the [deploy_local.cmd](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/deploy_local.cmd) script (for Windows) if the `modpath` variable in the script is matching the path you have defined for your Arma 3 installation. _Please do not commit these changes ;)_
+3. If you managed to do this as well (then you're way more competent than I am) you can start using [build_deploy_local.cmd](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/build_deploy_local.cmd) (again only Windows) to build the mod and deploy it directly to your mod folder. Therefore just run `build_deploy_local.cmd` from your CMD while within the root of the mod folder. The output of the build and deploy script should look like this: [build_deploy_local.cmd output](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Development-&-Contributing#build_deploy_localcmd-output)
 
-5. When starting Arma 3 now please be sure to have `-filePatching` enabled. More infos [here](https://community.bistudio.com/wiki/Arma_3_Startup_Parameters). You can also enable it via the official Arma 3 Launcher. ![abc](https://i.imgur.com/DyXOmed.png)
+4. When starting Arma 3 now please be sure to have `-filePatching` enabled. More infos [here](https://community.bistudio.com/wiki/Arma_3_Startup_Parameters). You can also enable it via the official Arma 3 Launcher. ![abc](https://i.imgur.com/DyXOmed.png)
 
 There are two ways to develop the unpacked mod now. You can either make changes right away and recompile the functions ingame or you have to use [build_deploy_local.cmd](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/build_deploy_local.cmd) and restart Arma 3. The latter is only needed when you defined new functions in the **CfgFunctions.hpp** (as far as I know). If the function already exists and just needs some tweaks you can simple edit it in place and recompile it ingame.
 
