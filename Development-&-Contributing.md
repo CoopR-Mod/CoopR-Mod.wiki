@@ -18,7 +18,7 @@ To develop with the unpacked mod sources you have to do several steps. For this 
 
 There are two ways to develop the unpacked mod now. You can either make changes right away and recompile the functions ingame or you have to use [build_deploy_local.cmd](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/build_deploy_local.cmd) and restart Arma 3. The latter is only needed when you defined new functions in the **CfgFunctions.hpp** (as far as I know). If the function already exists and just needs some tweaks you can simple edit it in place and recompile it ingame.
 
-## Addons
+# Addons
 Listed are all addons separated by different concerns and responsibilities. There are two categories of addons; **system** and **gameplay** that differ between the mods base systematics and the gameplay features being added.
 ### Core (System)
 This addon holds the initial functionality to startup the mod context. Also all project wide .cpp configurations like macro definitions, etc. are placed in here. See the core addon as the bootstrapping for the whole mod. If the setup validation fails in this script logic the whole mod will not be loaded properly.
@@ -38,16 +38,16 @@ A collection of functions that handles the armory user interface interaction and
 All functionality that enables players to gather intelligence information (see [Intelligence & Informations](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Concepts-(CoopR-Mod)#intelligence--informations) for details) and deliver them to the intelligence officer NPC. These functions will handle everything from simply dropping intel items on elimination of units to marking the enemy positions on the map when enough intel information is collected.
 ### Supply (Gameplay)
 Defines all scripts for the supplement features described in [Resources & Supplements](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Concepts-(CoopR-Mod)#resources--supplement) and as rough [idea description](https://github.com/CoopR-Mod/CoopR-Mod/wiki/The-Idea#resources--supplement). This includes dialogs for the supply request menu and logic to determine if a squad/player is able to call for supplies etc. Also the logic for onfield nourishments like water and food is defined in here.
-## Contributing Guidelines
+# Contributing Guidelines
 
 When contributing to this repository, please first discuss the change you wish to make via issue,
 email, or any other method with the owners of this repository before making a change. 
 
 Please note we have a code of conduct, please follow it in all your interactions with the project.
 
-## Pull Request Process
+# Pull Request Process
 
-### Git Workflow
+## Git Workflow
 * Checkout the ``development`` branch
 * Pull the actual state of the ``development`` branch
 * Create a feature branch by this convention: ``feature/<short_description>``
@@ -58,11 +58,11 @@ Please note we have a code of conduct, please follow it in all your interactions
 * Create a pull request -> `development`
 * Await review and communicate
 
-### Code of Conduct
+## Code of Conduct
 [Code of Conduct here](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/CONTRIBUTING.md#code-of-conduct)
 
-## References
-### build_deploy_local.cmd output
+# References
+## build_deploy_local.cmd output
 ```
 C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr>build_deploy_local.cmd
 
