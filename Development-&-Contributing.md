@@ -15,7 +15,15 @@ To develop with the unpacked mod sources you have to do several steps. For this 
 2. If you managed to do so you should check the [deploy_local.cmd](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/deploy_local.cmd) script (for Windows) if the `modpath` variable in the script is matching the path you have defined for your Arma 3 installation. _Please do not commit these changes ;)_
 3. If you managed to do this as well (then you're way more competent than I am) you can start using [build_deploy_local.cmd](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/build_deploy_local.cmd) (again only Windows) to build the mod and deploy it directly to your mod folder. Therefore just run `build_deploy_local.cmd` from your CMD while within the root of the mod folder. The output of the build and deploy script should look like this: [build_deploy_local.cmd output](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Development-&-Contributing#build_deploy_localcmd-output)
 
-4. When starting Arma 3 now please be sure to have `-filePatching` enabled. More infos [here](https://community.bistudio.com/wiki/Arma_3_Startup_Parameters). You can also enable it via the official Arma 3 Launcher. ![abc](https://i.imgur.com/DyXOmed.png)
+4. Now let's see if ArmA 3 is starting with CoopR-Mod enabled. Therefore use the your favorite launcher and load **@CoopR** as Mod and **@CBA_3** as well. Start ArmA 3 and check if the mod loaded successfully by looking at the bottom of the main menu screen. There should be an icon that shows "CoopR Mod" when hovering over it.
+
+## 1.3 Develop the feature
+If the validation of the mod load went fine you can start creating the new feature. This feature should do nothing more then adding a new action to the player actions that shows a [hint](https://community.bistudio.com/wiki/hint) popup on the upper right corner.
+
+1. Open the mod project you cloned to the `C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr` (or the one you've customized) path.
+
+
+x. When starting Arma 3 now please be sure to have `-filePatching` enabled. More infos [here](https://community.bistudio.com/wiki/Arma_3_Startup_Parameters). You can also enable it via the official Arma 3 Launcher. ![abc](https://i.imgur.com/DyXOmed.png)
 
 There are two ways to develop the unpacked mod now. You can either make changes right away and recompile the functions ingame or you have to use [build_deploy_local.cmd](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/build_deploy_local.cmd) and restart Arma 3. The latter is only needed when you defined new functions in the **CfgFunctions.hpp** (as far as I know). If the function already exists and just needs some tweaks you can simple edit it in place and recompile it ingame.
 
