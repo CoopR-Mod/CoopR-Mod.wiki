@@ -2,7 +2,7 @@
 This chapter will describe everything you need to know to start developing and therefore contributing to the CoopR Mod project. To know more about what CoopR is visit [The Idea](https://github.com/CoopR-Mod/CoopR-Mod/wiki/The-Idea).
 
 # How to add a new feature
-If you are keen to help out the mods development then this guide will tell you how to add a new feature or fix an existing bug. All these steps will explain step by step and by example how to add a new feature to CoopR Mod. Please consider that this example feature is only for tutorial purpose and may does not make much sense ;)
+If you are keen to help out the mods development then this guide will tell you how to add a new feature or fix an existing bug. This will help you step by step and by example how to add a new feature to CoopR Mod. Please consider that this example feature is only for tutorial purpose and may does not make much sense ;)
 ## Development Setup
 First of all you need to checkout the mods source files in order to do changes on it at all. Therefore please follow the next chapters.
 ### Clone Mod Source
