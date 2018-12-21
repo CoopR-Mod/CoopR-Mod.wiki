@@ -3,7 +3,7 @@ This chapter will describe everything you need to know to start developing and t
 
 # How to add a new feature
 If you are keen to help out the mods development then this guide will tell you how to add a new feature or fix an existing bug. This will help you step by step and by example how to add a new feature to CoopR Mod. Please consider that this example feature is only for tutorial purpose and may not make much sense ;)
-## Development Setup
+## 1. Development Setup
 First of all you need to checkout the mods source files in order to do changes on it at all. Therefore please follow the next chapters.
 ### Clone Mod Source
 First of all you have to download the mod source files and it's tooling. Therefore simply clone the repository via git.
