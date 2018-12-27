@@ -34,6 +34,13 @@ It should look like this ![](https://i.imgur.com/mrC2zL8.png)
 
 6. You should now create the file in the mentioned path `\core\functions\fn_boostReputation.sqf`. As content simply add this script snippet. This guide is not about SQF or Scripting in ArmA. The code will not be explained.
 
+```
+#include "script_component.hpp"
+private _currentReputation = player getVariable COOPR_KEY_REPUTATION;
+player setVariable [COOPR_KEY_REPUTATION, _currentReputation + 5];
+INFO("adding +5 reputation to the player"); // CoopR logging statement
+```
+
 x. When starting Arma 3 now please be sure to have `-filePatching` enabled. More infos [here](https://community.bistudio.com/wiki/Arma_3_Startup_Parameters). You can also enable it via the official Arma 3 Launcher. ![abc](https://i.imgur.com/DyXOmed.png)
 
 There are two ways to develop the unpacked mod now. You can either make changes right away and recompile the functions ingame or you have to use [build_deploy_local.cmd](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/build_deploy_local.cmd) and restart Arma 3. The latter is only needed when you defined new functions in the **CfgFunctions.hpp** (as far as I know). If the function already exists and just needs some tweaks you can simple edit it in place and recompile it ingame.
