@@ -25,6 +25,8 @@ If the validation of the mod load went fine you can start creating the new featu
 
 2. Now let's say we wanna add a function that adds +5 [Reputation Points](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Concepts-(CoopR-Mod)#reputation-rpt) to a player. First you should figure out to what scope this feature might belong to. CoopR-Mod has a base structure of addons and tries to create a bit of an architecture here. To see all addons and what their responsibility/scope is take a look at [Addons](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Development-&-Contributing#addons).
 
+3. It might happen that it is not completly clear where this new feature might belong to. Another way to check is any existing functions/variables or such already exist in the code base. This might give you an idea in what scope they are developed. Searching for the term **reputation** in the source code shows that there are functions named this way. These functions lie within the **core** addon folder. This indicates that features doing "stuff" with the players reputation belong into the *core* scope and should therefore be added there.
+
 
 x. When starting Arma 3 now please be sure to have `-filePatching` enabled. More infos [here](https://community.bistudio.com/wiki/Arma_3_Startup_Parameters). You can also enable it via the official Arma 3 Launcher. ![abc](https://i.imgur.com/DyXOmed.png)
 
