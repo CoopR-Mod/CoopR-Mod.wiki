@@ -19,7 +19,7 @@ To develop with the unpacked mod sources you have to do several steps. For this 
 4. Now let's see if ArmA 3 is starting with CoopR-Mod enabled. Use the your favorite launcher and load **@CoopR** as Mod and **@CBA_A3** as well. Start ArmA 3 and check if the mod loaded successfully by looking at the bottom of the main menu screen. There should be an icon that shows "CoopR Mod" when hovering over it.
 
 ## 2. Develop The Feature
-If the validation of the mod load went fine you can start creating the new feature. This feature should do nothing more then adding a new action to the player actions that shows a [hint](https://community.bistudio.com/wiki/hint) popup on the upper right corner.
+If the validation of the mod load went fine you can start creating the new feature.
 
 1. Open the mod project you cloned to the `C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr` (or the one you've customized) path.
 
