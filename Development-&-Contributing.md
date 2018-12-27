@@ -29,6 +29,8 @@ If the validation of the mod load went fine you can start creating the new featu
 
 4. At this point it should be  know into which addon the new function should be created. The [ArmA Wiki](https://community.bistudio.com/wiki/Arma_3_Functions_Library) tells how to add new functions to a mod. To keep things simple just take a look into the [CfgFunctions.hpp](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/CfgFunctions.hpp) of the *core* addon. Look for the namespace of `coopr_core_functions`. Ignore the other namespaces since they are specific to the *core* addon and are out of this guides scope.
 
+5. 
+
 x. When starting Arma 3 now please be sure to have `-filePatching` enabled. More infos [here](https://community.bistudio.com/wiki/Arma_3_Startup_Parameters). You can also enable it via the official Arma 3 Launcher. ![abc](https://i.imgur.com/DyXOmed.png)
 
 There are two ways to develop the unpacked mod now. You can either make changes right away and recompile the functions ingame or you have to use [build_deploy_local.cmd](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/build_deploy_local.cmd) and restart Arma 3. The latter is only needed when you defined new functions in the **CfgFunctions.hpp** (as far as I know). If the function already exists and just needs some tweaks you can simple edit it in place and recompile it ingame.
