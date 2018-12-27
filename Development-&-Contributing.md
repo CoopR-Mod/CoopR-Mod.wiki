@@ -29,7 +29,7 @@ If the validation of the mod load went fine you can start creating the new featu
 
 4. At this point it should be known into which addon the new function will be created. The [ArmA Wiki](https://community.bistudio.com/wiki/Arma_3_Functions_Library) tells how to add new functions to a mod. To keep things simple just take a look into the [CfgFunctions.hpp](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/CfgFunctions.hpp) of the *core* addon. Look for the namespace of `coopr_core_functions`. Ignore the other namespaces since they are specific to the *core* addon and are out of this guides scope.
 
-5. 
+5. Now add the new function by adding a new entry. Name the function `boostReputation`. Now you declared a new function for the mod. The ArmA 3 engine will now look for a file `\core\functions\fn_boostReputation.sqf`.
 
 x. When starting Arma 3 now please be sure to have `-filePatching` enabled. More infos [here](https://community.bistudio.com/wiki/Arma_3_Startup_Parameters). You can also enable it via the official Arma 3 Launcher. ![abc](https://i.imgur.com/DyXOmed.png)
 
