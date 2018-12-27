@@ -27,6 +27,7 @@ If the validation of the mod load went fine you can start creating the new featu
 
 3. When reading through the [Addons](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Development-&-Contributing#addons) it sometimes still is not clear where a new feature might belong to. Another way is to search for any existing functions/variables or such that already exists in the code base. Searching for the term **reputation** in the source code shows that there are functions named similar. These functions lie within the **core** addon folder. This indicates that features doing "stuff" with the players reputation belong into the *core* scope and should therefore be added there.
 
+4. It should be clear in which addon the new function should be created. The [ArmA Wiki](https://community.bistudio.com/wiki/Arma_3_Functions_Library) tells how to add new functions to a mod. To keep things simple just take a look into the [CfgFunctions.hpp](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/CfgFunctions.hpp) of the *core* addon.
 
 x. When starting Arma 3 now please be sure to have `-filePatching` enabled. More infos [here](https://community.bistudio.com/wiki/Arma_3_Startup_Parameters). You can also enable it via the official Arma 3 Launcher. ![abc](https://i.imgur.com/DyXOmed.png)
 
