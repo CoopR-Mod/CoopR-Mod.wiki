@@ -6,6 +6,7 @@ Please note that every module is always subject to change and might get replaced
 # Module Setup
 The setup that is needed to have CoopR Mod running at a minimum feature scale. This will not contain any persistence for players. For demo or quick development purposes this setup is the best to use.
 * [Core](https://github.com/CoopR-Mod/CoopR-Mod/wiki/How-to-setup-a-mission#coopr-core)
+* [HQ](https://github.com/CoopR-Mod/CoopR-Mod/wiki/How-to-setup-a-mission#coopr-hq)
 
 # Modules
 ## CoopR Core
