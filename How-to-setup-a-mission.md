@@ -19,7 +19,7 @@ The first and most important module. Without it CoopR will not run at all. It al
 | Wounded in Action malus multiplier|Number| The negativ modifier for reputation points if players get eliminated before being able to make an after action report | 0.5 |
 
 ## CoopR HQ
-The first and most important module. Without it CoopR will not run at all. It allows to configure the core gameplay features.
+This module defines the location of the Headquarter. Its **position** reflects the spawn position for players joining the configured side and faction.
 ### Parameter
 
 | Name| Type| Description |Example|
