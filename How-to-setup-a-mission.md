@@ -30,7 +30,7 @@ This module defines the location of the Headquarter. Its **position** reflects t
 | Faction |String| The faction this HQ is setup for (needs to fit for the side selection) | "BLU_F" |
 
 ## CoopR Lobby
-The location where new joined players will spawn is defined by the lobby module.
+The location where new joined players will spawn is defined by the lobby module. It is important to be integrated otherwise players will not have the chance to chose a character and will simply spawn on the editor placed position.
 ### Parameter
 
 | Name| Type| Description |Example|
