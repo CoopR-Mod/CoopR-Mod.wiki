@@ -3,9 +3,10 @@ The mission setup is completly managed with editor modules. There a quite a lot 
 
 Please note that every module is always subject to change and might get replaced or removed.
 
-## Initial Module Setup
-### CoopR Core
-The first and most important module. Without it CoopR will not run at all. It describes the following parameter.
+# Initial Module Setup
+## CoopR Core
+The first and most important module. Without it CoopR will not run at all. It allows to configure the core gameplay features.
+### Parameter
 
 | Name| Type| Description |Example|
 | ------------- |:-------------|:-------------|:-------------|
