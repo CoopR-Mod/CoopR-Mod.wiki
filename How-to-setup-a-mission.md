@@ -7,6 +7,8 @@ Please note that every module is always subject to change and might get replaced
 ### CoopR Core
 The first and most important module. Without it CoopR will not run at all. It describes the following parameter.
 
-| Name| Type| Description |
-| ------------- |:-------------|:-------------|
-| Logging Level|Selection| Will define the logging level for this module and its functions|
+| Name| Type| Description |Example|
+| ------------- |:-------------|:-------------|:-------------|
+| Logging Level|Selection| Will define the logging level for this module and its functions| Official/Local/Custom |
+| Reputation per enemy (infantry)|Number| The reputation points gained per hostile infantry elimination|5 |
+| Wounded in Action malus multiplier|Number| The negativ modifier for reputation points if players get eliminated before being able to make an after action report | 0.5 |
