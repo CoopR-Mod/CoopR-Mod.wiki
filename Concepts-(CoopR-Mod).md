@@ -1,6 +1,8 @@
 # Preface
 The following concepts were roughly defined at the beginning of the development of CoopR Mod but evolved into full concepts towards the release of v1.0. Everything listed here is _subject to change_ and _work in progress_
 ## Gameplay
+### Mission/Task
+When a squad is on a mission they are allowed to leave the HQ with their resources and assigned vehicles. The squad has to maintain all those items throughout the mission. Since a mission can last several hours or days it is important for the squad to bring food and equipment for temporary sheltering/camping.
 ### Desertion Zone
 If not assigned to a task/mission players are **not** allowed to leave their HQ base. They need to stay within the boundaries. Leaving these will trigger a countdown. If the countdown is expired the players will be spawned back to the HQ and receive a desertion marker/debuff.
 ## Character
