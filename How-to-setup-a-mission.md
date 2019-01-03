@@ -7,6 +7,7 @@ Please note that every module is always subject to change and might get replaced
 The setup that is needed to have CoopR Mod running at a minimum feature scale. This will not contain any persistence for players. For demo or quick development purposes this setup is the best to use.
 * [Core](https://github.com/CoopR-Mod/CoopR-Mod/wiki/How-to-setup-a-mission#coopr-core)
 * [HQ](https://github.com/CoopR-Mod/CoopR-Mod/wiki/How-to-setup-a-mission#coopr-hq)
+* [Lobby](https://github.com/CoopR-Mod/CoopR-Mod/wiki/How-to-setup-a-mission/_edit#coopr-lobby)
 
 # Modules
 ## CoopR Core
@@ -27,3 +28,11 @@ This module defines the location of the Headquarter. Its **position** reflects t
 | ------------- |:-------------|:-------------|:-------------|
 | Side |Selection| The side this HQ is setup for.| West/East |
 | Faction |String| The faction this HQ is setup for (needs to fit for the side selection) | "BLU_F" |
+
+## CoopR Lobby
+The location where new joined players will spawn is defined by the lobby module.
+### Parameter
+
+| Name| Type| Description |Example|
+| ------------- |:-------------|:-------------|:-------------|
+| Logging Level|Selection| Will define the logging level for this module and its functions| Official/Local/Custom |
