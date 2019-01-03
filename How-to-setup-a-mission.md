@@ -16,7 +16,7 @@ The first and most important module. Without it CoopR will not run at all. It al
 
 | Name| Type| Description |Example|
 | ------------- |:-------------|:-------------|:-------------|
-| Logging Level|Selection| Will define the logging level for this module and its functions| Official/Local/Custom |
+| Logging Level|Selection| Defines the logging level for this module and its functions| Official/Local/Custom |
 | Reputation per enemy (infantry)|Number| The reputation points gained per hostile infantry elimination|5 |
 | Wounded in Action malus multiplier|Number| The negativ modifier for reputation points if players get eliminated before being able to make an after action report | 0.5 |
 
@@ -35,4 +35,4 @@ The location where new joined players will spawn is defined by the lobby module.
 
 | Name| Type| Description |Example|
 | ------------- |:-------------|:-------------|:-------------|
-| Logging Level|Selection| Will define the logging level for this module and its functions| Official/Local/Custom |
+| Logging Level|Selection| Defines the logging level for this module and its functions| Official/Local/Custom |
