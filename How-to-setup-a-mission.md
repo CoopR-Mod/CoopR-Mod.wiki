@@ -5,7 +5,7 @@ Please note that every module is always subject to change and might get replaced
 
 ## Initial Module Setup
 ### CoopR Core
-The first and most important module. Without it CoopR will not run at all. It described the following parameter.
+The first and most important module. Without it CoopR will not run at all. It describes the following parameter.
 
 | Name| Type| Description |
 | ------------- |:-------------|:-------------|
