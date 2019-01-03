@@ -1,5 +1,8 @@
 # Preface
 The following concepts were roughly defined at the beginning of the development of CoopR Mod but evolved into full concepts towards the release of v1.0. Everything listed here is _subject to change_ and _work in progress_
+## Gameplay
+### Desertion Zone
+If not assigned to a task/mission players are **not** allowed to leave their HQ base. They need to stay within the boundaries. Leaving these will trigger a countdown. If the countdown is expired the players will be spawned back to the HQ and receive a desertion marker/debuff.
 ## Character
 When joining a CoopR mission the first thing you'll see is the character selection menu. Here you can choose a role and a name for your specific character. Every player (by SteamID) can have up to three different characters. Characters can be removed at any time.
 ### Reputation (RPT)
