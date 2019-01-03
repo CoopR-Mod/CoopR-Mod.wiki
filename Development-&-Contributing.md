@@ -41,7 +41,7 @@ player setVariable [COOPR_KEY_REPUTATION, _currentReputation + 5];
 INFO("adding +5 reputation to the player"); // CoopR logging statement
 ```
 
-x. When starting Arma 3 now please be sure to have `-filePatching` enabled. More infos [here](https://community.bistudio.com/wiki/Arma_3_Startup_Parameters). You can also enable it via the official Arma 3 Launcher. ![abc](https://i.imgur.com/DyXOmed.png)
+7. Now it is time to launch ArmA 3 and test the new function. When starting ArmA 3 now please be sure to have `-filePatching` enabled. More infos [here](https://community.bistudio.com/wiki/Arma_3_Startup_Parameters). You can also enable it via the official Arma 3 Launcher. ![abc](https://i.imgur.com/DyXOmed.png)
 
 There are two ways to develop the unpacked mod now. You can either make changes right away and recompile the functions ingame or you have to use [build_deploy_local.cmd](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/build_deploy_local.cmd) and restart Arma 3. The latter is only needed when you defined new functions in the **CfgFunctions.hpp** (as far as I know). If the function already exists and just needs some tweaks you can simple edit it in place and recompile it ingame.
 
