@@ -16,6 +16,7 @@ Macros are separated into contexts and therefore in differently named .cpp files
 |define.hpp|conventional file for predefined classes for GUI development|
 |globals.hpp|defines globally used hash keys and complex values as named macros|
 |helper.hpp|defines macros to avoid boilerplate SQF keywords or functions|
+|testing.hpp|defines macros for unit tests|
 
 # Debugging
 CoopR-Mod defines several macros for logging. You can find the definition in [debug.hpp](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/debug.hpp). This is the logging format:
