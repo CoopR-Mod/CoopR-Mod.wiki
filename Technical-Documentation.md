@@ -20,3 +20,7 @@ So if you use a INFO log macro `INFO("this works")` in a function that is define
 |DEBUG3|DEBUG3("This is a debugabout %1 and %2", "stuff I saw", "not saw")|
 |ERROR|ERROR("This is an error")|
 
+### Special Logging
+| Name| Example |
+| ------------- |:-------------|
+|SETUPERROR|SETUPERROR("This module failed to setup")|
