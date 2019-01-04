@@ -14,10 +14,9 @@ The definition of all global macros is within the [Core](https://github.com/Coop
 | Name| Responsibility|
 | ------------- |:-------------|
 |debug.hpp|defines all macros for the use of debugging/log messages|
-|constants.hpp|defines constants to make flags or boolean parameters easier to read (might get merged with globals.hpp)|
 |define.hpp|conventional file for predefined classes for GUI development|
 |globals.hpp|defines globally used hash keys and complex values as named macros|
-|helper.hpp|defines macros to avoid boilerplate SQF keywords or functions|
+|helper.hpp|defines macros to avoid boilerplate SQF keywords or functions and to make constants for flags or boolean parameters easier to read|
 |testing.hpp|defines macros for unit tests|
 ## Addon Macros
 Each addon has to define some concrete values like the context name of the addon (needed for debugging/log messages) and such. These are defined via the **script_component.hpp** file that is located in every addon folder. All addon function specific macros are defined here as well.
