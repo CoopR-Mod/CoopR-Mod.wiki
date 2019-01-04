@@ -10,8 +10,12 @@ So if you use a INFO log macro `INFO("this works")` in a function that is define
 [Server] COOPR.LOBBY.info - "this works"
 ```
 
-| Name| Example | in RPT | 
-| ------------- |:-------------|:-------------| 
-|INFO|INFO("This is an information")||
-|INFO2|INFO2("This is an information about %1", "stuff I saw")| |
+| Name| Example |
+| ------------- |:-------------|
+|INFO|INFO("This is an information")|
+|INFO2|INFO2("This is an information about %1", "stuff I saw")|
+|INFO3|INFO3("This is an information about %1 and %2", "stuff I saw", "not saw")|
+|DEBUG|DEBUG("This is an information")|
+|DEBUG2|DEBUG2("This is an information about %1", "stuff I saw")|
+|DEBUG3|DEBUG3("This is an information about %1 and %2", "stuff I saw", "not saw")|
 
