@@ -1,5 +1,13 @@
 # Preface
 The following text will cover all CoopR-Mod specific technical details.
+## Macros
+This mod defines some macros to help development and have one location for change for globally used values. These macros are therefore used as named placeholders for complex static values like predefined arrays or as some kind of static configuration for hardcoded values. The definition of all global macros is within the [Core](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Development-&-Contributing#core-system) addon. This is also the reason why all other addons have to be dependend on the core addon. As stated in every addons **config.cpp**:
+```
+ requiredAddons[] = {
+            "coopr_core"
+        };
+```
+
 ## Debugging
 CoopR-Mod defines several macros for logging. You can find the definition in [debug.hpp](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/debug.hpp). This is the logging format:
 ```
