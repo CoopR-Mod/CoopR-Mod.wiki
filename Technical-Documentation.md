@@ -26,3 +26,6 @@ This log statement should only be used when no logging setup was executed since 
 | Name| Example |
 | ------------- |:-------------|
 |SETUPERROR|SETUPERROR("This module failed to setup")|
+
+### Implementation
+The debugging functionality is implemented by having a function [setLogLevel](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/helper/fn_setLogLevel.sqf) and [getLogLevel](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/helper/fn_setLogLevel.sqf). The setter is called in every
