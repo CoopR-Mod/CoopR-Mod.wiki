@@ -28,4 +28,4 @@ This log statement should only be used when no logging setup was executed since 
 |SETUPERROR|SETUPERROR("This module failed to setup")|
 
 ### Implementation
-The debugging functionality is implemented by having a function [setLogLevel](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/helper/fn_setLogLevel.sqf) and [getLogLevel](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/helper/fn_setLogLevel.sqf). The setter is called in every
+The debugging functionality is implemented by having a function [setLogLevel](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/helper/fn_setLogLevel.sqf) and [getLogLevel](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/helper/fn_setLogLevel.sqf). The internal data struture is a CBA hash to store the log level of each addon context. The setter is used in every module setup function like for instance [setupCoreModule](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/init/fn_setupCoreModule.sqf). The getter is called by the macros
