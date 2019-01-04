@@ -1,7 +1,7 @@
 # Preface
 The following text will cover all CoopR-Mod specific technical details.
 ## Debugging
-CoopR-Mod defines several macros for logging. You can find the definition here [debug.hpp](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/debug.hpp). This is the logging format:
+CoopR-Mod defines several macros for logging. You can find the definition in [debug.hpp](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/debug.hpp). This is the logging format:
 ```
 [<machine>] COOPR.<addon>.<level> - "the log text"
 ```
@@ -28,4 +28,4 @@ This log statement should only be used when no logging setup was executed since 
 |SETUPERROR|SETUPERROR("This module failed to setup")|
 
 ### Implementation
-The debugging functionality is implemented by having a function [setLogLevel](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/helper/fn_setLogLevel.sqf) and [getLogLevel](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/helper/fn_setLogLevel.sqf). The internal data struture is a CBA hash to store the log level of each addon context. The setter is used in every module setup function like for instance [setupCoreModule](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/init/fn_setupCoreModule.sqf). The getter is called by the the mentioned debugging macros like DEBUG or INFO. All these are
+The debugging functionality is implemented by having a function [setLogLevel](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/helper/fn_setLogLevel.sqf) and [getLogLevel](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/helper/fn_setLogLevel.sqf). The internal data struture is a CBA hash to store the log level of each addon context. The setter is used in every module setup function like for instance [setupCoreModule](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/init/fn_setupCoreModule.sqf). The getter is called by the the mentioned debugging macros like DEBUG or INFO to determine if a log statement should be printed or not. If the log level is set to "Info" only INFO debug macros will be used. If it is set to "Debug" all debug macros will be used.
