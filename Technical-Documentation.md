@@ -21,6 +21,7 @@ So if you use a INFO log macro `INFO("this works")` in a function that is define
 |ERROR|ERROR("This is an error")|
 
 ### Special Logging
+This log statement should only be used when no logging setup was executed since it does not depend on defined log levels. This is actually only the case before modules have been setup and therefore it is called "SETUPERROR".
 | Name| Example |
 | ------------- |:-------------|
 |SETUPERROR|SETUPERROR("This module failed to setup")|
