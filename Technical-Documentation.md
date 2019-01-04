@@ -18,7 +18,7 @@ Macros are separated into contexts and therefore in differently named .cpp files
 |helper.hpp|defines macros to avoid boilerplate SQF keywords or functions|
 |testing.hpp|defines macros for unit tests|
 ## Addon Macros
-Each addon has to define some concrete values like the context name of the addon (needed for debugging/log messages) and such. These are defined via the **script_component.hpp** file and lies in every addon folder. All addon function specific macros are defined here as well.
+Each addon has to define some concrete values like the context name of the addon (needed for debugging/log messages) and such. These are defined via the **script_component.hpp** file that is located in every addon folder. All addon function specific macros are defined here as well.
 
 # Debugging
 CoopR-Mod defines several macros for logging. You can find the definition in [debug.hpp](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/debug.hpp). This is the logging format:
