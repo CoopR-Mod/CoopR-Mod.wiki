@@ -16,4 +16,4 @@ All official CoopR-Servers will run with ALiVE and ACE3 at its core. Depending o
   - [Concepts for CoopR-Servers](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Concepts-(CoopR-Server))
 * [Technical Documentation](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Technical-Documentation)
   - [Macros](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Technical-Documentation#macros)
-  - [Debugging](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Technical-Documentation#debugging)
+  - [Debugging and Logging](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Technical-Documentation#debugging-and-logging)
