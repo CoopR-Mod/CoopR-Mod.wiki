@@ -1,6 +1,6 @@
 # Preface
 The following text will cover all CoopR-Mod specific technical details.
-## Macros
+# Macros
 This mod defines some macros to help development and have one location for change for globally used values. These macros are therefore used as named placeholders for complex static values like predefined arrays or as some kind of static configuration for hardcoded values. The definition of all global macros is within the [Core](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Development-&-Contributing#core-system) addon. This is also the reason why all other addons have to be dependend on the core addon. As stated in every addons **config.cpp**:
 ```
  requiredAddons[] = {
@@ -14,7 +14,7 @@ Macros are separated into contexts and therefore in differently named .cpp files
 |debug.hpp|defines all macros for the use of debugging/log messages|
 
 
-## Debugging
+# Debugging
 CoopR-Mod defines several macros for logging. You can find the definition in [debug.hpp](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/debug.hpp). This is the logging format:
 ```
 [<machine>] COOPR.<addon>.<level> - "the log text"
@@ -23,7 +23,7 @@ So if you use a INFO log macro `INFO("this works")` in a function that is define
 ```
 [Server] COOPR.LOBBY.info - "this works"
 ```
-### Common Logging
+## Common Logging
 | Name| Example |
 | ------------- |:-------------|
 |INFO|INFO("This is an information")|
@@ -34,12 +34,12 @@ So if you use a INFO log macro `INFO("this works")` in a function that is define
 |DEBUG3|DEBUG3("This is a debugabout %1 and %2", "stuff I saw", "not saw")|
 |ERROR|ERROR("This is an error")|
 
-### Special Logging
+## Special Logging
 This log statement should only be used when no logging setup was executed since it does not depend on defined log levels. This is actually only the case before modules have been setup and therefore it is called "SETUPERROR".
 
 | Name| Example |
 | ------------- |:-------------|
 |SETUPERROR|SETUPERROR("This module failed to setup")|
 
-### Implementation
+## Implementation
 The debugging functionality is implemented by having a function [setLogLevel](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/helper/fn_setLogLevel.sqf) and [getLogLevel](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/helper/fn_setLogLevel.sqf). The internal data struture is a CBA hash to store the log level of each addon context. The setter is used in every module setup function like for instance [setupCoreModule](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/init/fn_setupCoreModule.sqf). The getter is called by the mentioned debugging macros like DEBUG or INFO to determine if a log statement should be printed or not. If the log level is set to "Info" only INFO debug macros will be used. If it is set to "Debug" all debug macros will be used.
