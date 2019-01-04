@@ -22,7 +22,7 @@ The definition of all global macros is within the [Core](https://github.com/Coop
 ## Addon Macros
 Each addon has to define some concrete values like the context name of the addon (needed for debugging/log messages) and such. These are defined via the **script_component.hpp** file that is located in every addon folder. All addon function specific macros are defined here as well.
 
-# Debugging
+# Debugging and Logging
 CoopR-Mod defines several macros for logging. You can find the definition in [debug.hpp](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/debug.hpp). This is the logging format:
 ```
 [<machine>] COOPR.<addon>.<level> - "the log text"
