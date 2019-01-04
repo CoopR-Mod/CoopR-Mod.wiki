@@ -44,7 +44,7 @@ INFO("adding +5 reputation to the player"); // CoopR logging statement
 
 8. Now it is time to launch ArmA 3 and test the new function. When starting ArmA 3 now please be sure to have `-filePatching` enabled. More infos [here](https://community.bistudio.com/wiki/Arma_3_Startup_Parameters). You can also enable it via the official Arma 3 Launcher. ![abc](https://i.imgur.com/DyXOmed.png)
 
-9. Just launch a new Virtual Reality (or whatever you like) mission in the editor. Before we can test our function we need to initialize/setup CoopR-Mod. Editor modules are available to do so. Please read this guide to setup a simple CoopR mission.
+9. Just launch a new Virtual Reality (or whatever you like) mission in the editor. Before we can test our function we need to initialize/setup CoopR-Mod. Editor modules are available to do so. Please read the guide on how to setup a simple CoopR mission: [How to setup a mission](https://github.com/CoopR-Mod/CoopR-Mod/wiki/How-to-setup-a-mission).
 
 
 # Addons
