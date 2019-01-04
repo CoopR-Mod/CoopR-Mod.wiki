@@ -8,3 +8,5 @@
   - [Contributing Guidelines](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Development-&-Contributing#contributing-guidelines)
   - [Concepts for CoopR-Mod](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Concepts-(CoopR-Mod))
   - [Concepts for CoopR-Servers](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Concepts-(CoopR-Server))
+  - [Technical Documentation](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Technical-Documentation)
+
