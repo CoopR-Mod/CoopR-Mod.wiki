@@ -7,6 +7,12 @@ This mod defines some macros to help development and have one location for chang
             "coopr_core"
         };
 ```
+Macros are separated into contexts and therefore in differently named .cpp files. Here is a list of all actually used macro definitions.
+
+| Name| Responsibility|
+| ------------- |:-------------|
+|debug.hpp|defines all macros for the use of debugging/log messages|
+
 
 ## Debugging
 CoopR-Mod defines several macros for logging. You can find the definition in [debug.hpp](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/debug.hpp). This is the logging format:
