@@ -6,8 +6,8 @@ If not assigned to a task/mission players are **not** allowed to leave their HQ 
 ## Missions/Tasks
 When a squad is on a mission they are allowed to leave the HQ with their resources and assigned vehicles. The squad has to maintain all those items throughout the mission. Since a mission can last several hours or days it is important for the squad to bring food and equipment for temporary sheltering/camping.
 ### Mission Types
-## Recon
-These missions will be launched if no attack tasks are available. A squad is therefore tasked to recon a specific area and mark enemy movement. When reporting those the HQ will generate attack missions out of these. A recon mission can maybe last longer than a day since the squad has to infiltrate enemy territory and observe the area for a given time. When enemy movement is spotted the squad can report via a RECONREP. The RECONREP does not have to be 100% accurate. For instance if the squad is spotting a group of three
+#### Recon
+These missions will be launched if no attack tasks are available. A squad is therefore tasked to recon a specific area and mark enemy movement. When reporting enemy locations the HQ will generate attack missions out of these. A recon mission can maybe last longer than a day since the squad has to infiltrate enemy territory and observe the area for a given time and afterwards exfiltrate the area safely. When enemy movement is spotted - the squad can report via a RECONREP. The RECONREP does not have to be 100% accurate. For instance if the squad is spotting a group of three hostile soldiers but are unsure if there are more maybe more than three they can tell the enemy has strength in platoon size. It is always better to assume worse situations. If the report is completely out aside from reality the squad might receive a negative recon reputation. So be sure to mark what you really see and not only what you assume.
 
 
 ## SITREP
