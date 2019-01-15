@@ -8,3 +8,11 @@ Here listed one can see all planned features and technical milestones as a roadm
 | Gameplay|Recon Tasks | Squads can be assigned to recon tasks and report enemy positions and movement | 0/3 |
 | Gameplay|Attack Tasks | Squads can be assigned to attack tasks. These are beforehand created through recon task results | 0/2 |
 | Technical|CoopR HQ Connection | The persistence layer can be setup to use the CoopR HQ webservices. This gives the option to have CoopR management features controlled with the browser | 0/1 |
+
+## v0.10
+| Type|Name | Description  | Tasks Completed|
+| ------------- |------------- |:-------------|-------------:|
+| Gameplay| Equipment Manager | Players can manage their stash and change equiptment and loadouts | 0/? |
+| Gameplay| Squad Creation | Players can manage squads. The squad creator is therefore the squad leader | 0/? |
+| Gameplay| Campsites | Squads can build up campsites when outside of the HQ to build temporary shelter for logging out | 0/? |
+| Gameplay| Nutrition | Players can die due starvation if no nutrition supplements are in their inventory | 0/? |
