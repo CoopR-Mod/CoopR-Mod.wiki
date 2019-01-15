@@ -2,6 +2,7 @@
 Here listed one can see all planned features and technical milestones as a roadmap.
 
 ## v0.9
-| Type| Description  | Completion|
-| ------------- |:-------------|-------------:|
-| Recon Task | Squads can be assigned to recon task and report enemy positions and movement | 0/3 |
+| Type|Name | Description  | Completion|
+| ------------- |------------- |:-------------|-------------:|
+| Gameplay|Recon Tasks | Squads can be assigned to recon task and report enemy positions and movement | 0/3 |
+| Technical|CoopR HQ Connection | The persistence layer can be setup to use the CoopR HQ webservices. This gives the option to have CoopR management features controlled with the browser | 0/1 |
