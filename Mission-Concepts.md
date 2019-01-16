@@ -3,11 +3,9 @@ When a squad is on a mission they are allowed to leave the HQ with their resourc
 # Recon Missions
 A squad will be assigned to a recon mission to discover and describe enemy locations and movement. This undergoing needs to be planned very well. Squads need to infiltrate enemy territory without any support and will be on their own. A recon mission can take up several hours. Squads will be dropped outside enemy territory and then have to march their way up to the recon target. When the recon target is reached the squad needs to provide as much information about enemy activity as possible. A squad will have to write down observations (RECONREP or SPOTREP) and then broadcast it to the headquarter. Broadcasting recon results is done by using a radio communication device. If no radio communication device is in use the recon squad has to report the results when returning to the headquarter. This might take up a lot of time since evaluation of the recon results can only start when the results are delivered. The headquarter will then evaluate the recon results. Depending on quality (accuracy) of the results the headquarter will create attack tasks out of it. If the accuracy of a recon result is not sufficient enough there will be no attack missions. This will slow down campaign progression since there is no combat happening.
 
-## Recon Results
+## Recon Reports
+When observing enemy activity a squad has to take notes of the most important informations like enemy unit kind, strength, position and behaviour. To actually bring these notes into the game mechanics a dialog can be opened to write down notes. When using CoopR-Mod with ALiVE you can also use the SPOTREP feature. A created recon report has to be brought to the headquarter so they can evaluate it and create attack orders out of these informations. To deliver a recon report you can use a radio communication device to directly broadcast the results or report them by "hand" by approaching the intelligence NPC in the headquarters.
 
-
-## ALiVE Integration
-This task can be integrated with ALiVE. Therefore RECONREPs will be substituted by SPOTREPs. Possible recon objectives will be determined by ALiVE OPCOM objectives (low priority ones). When a SPOTREP is created the reports need to be broadcasted to the HQ. When done CoopR will create tasks for those recon results.
 # Attack Missions
 Small attack/cripple tasks where a squad is ordered to assault enemy patrols or weak fortifications. These missions are normally a result out of recon missions where other squads find enemy locations. The HQ will then constructs attack missions out of these.
 # Resources & Supplements
