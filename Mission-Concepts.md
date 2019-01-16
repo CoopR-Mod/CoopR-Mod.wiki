@@ -6,5 +6,15 @@ These missions will be launched if no attack tasks are available. A squad is the
 This task can be integrated with ALiVE. Therefore RECONREPs will be substituted by SPOTREPs. Possible recon objectives will be determined by ALiVE OPCOM objectives (low priority ones). When a SPOTREP is created the reports need to be broadcasted to the HQ. When done CoopR will create tasks for those recon results.
 # Attack Missions
 Small attack/cripple tasks where a squad is ordered to assault enemy patrols or weak fortifications. These missions are normally a result out of recon missions where other squads find enemy locations. The HQ will then constructs attack missions out of these.
+# Resources & Supplements
+The squadleader/groupleader has the option to request supplies for future missions through a communication device. When requesting the PRIO of a squad is evaluated and therefore requests are approved or denied. A supply transport will spawn after a configurable delivery time and move to the specific dropoff position. The squads job is to unload the vehicle and store the resources in their squad stashes.
+
+**Planned resources:**
+
+| Type| Description  |
+| ------------- |:-------------|
+| Ammunition| Ammo resources for different weapon types (the squad has access to)|
+| Equipment| Everything from mines to other special equipments important for a mission (like the [ACE3 Stuff](https://ace3mod.com/wiki/class-names.html))|
+| Nourishment| If your mission takes longer than a day it is crucial to have the right amount of food and water with you |
 
 
