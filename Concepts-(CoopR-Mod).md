@@ -1,8 +1,6 @@
 # Preface
 The following concepts were roughly defined at the beginning of the development of CoopR Mod but evolved into full concepts towards the release of v1.0. Everything listed here is _subject to change_ and _work in progress_
 # Common Gameplay
-## Desertion Zone
-If not assigned to a task/mission players are **not** allowed to leave their HQ base. They need to stay within the boundaries. Leaving these will trigger a countdown. If the countdown is expired the players will be spawned back to the HQ and receive a desertion marker/debuff.
 ## Missions/Tasks
 When a squad is on a mission they are allowed to leave the HQ with their resources and assigned vehicles. The squad has to maintain all those items throughout the mission. Since a mission can last several hours or days it is important for the squad to bring food and equipment for temporary sheltering/camping.
 ### Recon
@@ -15,19 +13,9 @@ This task can be integrated with ALiVE. Therefore RECONREPs will be substituted 
 Small attack/cripple tasks where a squad is ordered to assault enemy patrols or weak fortifications. These missions are normally a result out of recon missions where other squads find enemy locations. The HQ will then constructs attack missions out of these.
 ## SITREP
 For the cause of information distribution it is also very important to provide the whole side's player base with SITREPs about a squads situation. When on a mission the squadleader needs to publish SITREPs about state of ammunition and other equipment. These informations are visible to all other squads/players. This way one squad can help out another squad with supply deliveries etc.
-# Character
-When joining a CoopR mission the first thing you'll see is the character selection menu. Here you can choose a role and a name for your specific character. Every player (by SteamID) can have up to three different characters. Characters can be removed at any time.
-## Reputation (RPT)
-Characters can receive reputation points for eliminating enemy units, vehicles, etc. Completing missions will give a fair amount of reputation points as well. In the future different actions, for instance giving an allied unit medical aid and such will add to the reputation system of the character as well.
-Important to note is that a character will only receive the full amount of reputation points when he completes a mission. Completing missions is defined by reporting After Action Reports (AAR) to the Commander NPC unit. When a character is not able to survive throughout a mission he will still receive 1/5 of the total amount of temporary reputation.
-### Temporary Reputation (TRPT)
-Whilst on a mission a character will achieve temporary reputation points. These will stay as long as the character is alive. When the character is Wounded in Action (WIA) he will lose his TRPT amount where 1/5 will be converted into RPT. Completing a mission through an AAR will convert the full amount of TRPT into RPT.
-## Wounded in Action (WIA)
-When a character is eliminated throughout a mission he will turn into the state of a wounded in action combatant. The player will be redirected to the character selection screen where he can see the cooldown timer for when the character will be ready to be played again. Meanwhile the player can use one of the other two characters if they aren't also in the WIA state.
 
-# Squad
-## Priority Rating (PRIO)
-A squad needs resources like ammunition, weaponsystems and vehicles. These can be requested by the High Commands supply service. The amount of PRIO determines what kind of weapons you are allowed to received and the time it takes to deliver. A squad that fails 3/4 of their missions or constantly loses their vehicles in combat will have a low PRIO rating and therefore has no chance to receive high tech equipment like drones or APCs.
+
+
 
 # Resources & Supplement
 The squadleader/groupleader has the option to request supplies for future missions through a communication device. When requesting the PRIO of a squad is evaluated and therefore requests are approved or denied. A supply transport will spawn after a configurable delivery time and move to the specific dropoff position. The squads job is to unload the vehicle and store the resources in their squad stashes.
