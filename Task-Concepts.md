@@ -21,7 +21,7 @@ Before a recon report will be converted into a real mission task there needs to 
 |checkType | This step will check for the type of an enemy unit. It is very difficult to differ between different armaments of units. This check will not be too picky. If a motorized unit is report it doesn't matter if they have an HMG or Anti-Tank mounted. A player will receive a bonus accuracy if the report fits exactly but he will not receive a penalty for not reporting it exactly |
 
 ## Task Generation
-Recon reports are the resource CoopR needs to create mission tasks. Different reports will result in different kind of missions. It is important to note that only reports that have an accuracy **above 60%** are used for mission generation. All below this threshold will be used for Re-Recon tasks. Here are some examples:
+Recon reports are the resource CoopR needs to create mission tasks. Different reports will result in different kind of missions. It is important to note that only reports that have an accuracy **above 60%** are used for mission generation. All below this threshold will be used for Re-Recon tasks. Here are some examples how different report data results in different task types:
 
 | Recon Report| Task Type|
 | ------------- |-------------:|
