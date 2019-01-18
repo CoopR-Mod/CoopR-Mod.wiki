@@ -44,7 +44,8 @@ In case the recon report is not accurate enough (below 60% accuracy) it will be 
 # Infiltration & Exfiltration
 A squad is not owning a vehicle pool. They have to request vehicles for their missions. Most importantly for missions is that they "book" infiltration and exfiltration vehicles. If a squad is out for an attack mission they need to be brought there by air for instance. But before they are deployed into the mission they also have to define when and where the transport helicopter has to return to pick them up again. If the squad will not appear at the exfiltration point as defined in the scheduling - the helicopter will leave the scene without them. Leaving them on their own. Surely the squad can request a new transport helicopter but this is out of the the planned situation and will result in a reputation and priority point penalty for the whole squad.
 
-# Resources & Supplements
+# Mission Planning
+## Resources & Supplements
 The squadleader/groupleader has the option to request supplies for future missions through a communication device. When requesting the PRIO of a squad is evaluated and therefore requests are approved or denied. A supply transport will spawn after a configurable delivery time and move to the specific dropoff position. The squads job is to unload the vehicle and store the resources in their squad stashes.
 
 **Planned resources:**
