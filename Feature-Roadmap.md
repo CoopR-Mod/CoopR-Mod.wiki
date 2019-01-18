@@ -11,6 +11,7 @@ Here listed one can see all planned features and technical milestones as a roadm
 ## v0.10
 | Type|Name | Description  | Tasks Completed|
 | ------------- |------------- |:-------------|-------------:|
+| Gameplay|Infiltration & Exfiltration | Squads need to request and plan infiltration and exfiltration support | 0/2 |
 | Gameplay| Equipment Manager | Players can manage their stash and change equiptment and loadouts | 0/? |
 | Gameplay| Squad Creation | Players can manage squads. The squad creator is therefore the squad leader | 0/? |
 | Gameplay| Campsites | Squads can build up campsites when outside of the HQ to build temporary shelter for logging out | 0/? |
