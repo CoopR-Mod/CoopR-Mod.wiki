@@ -1,6 +1,6 @@
 # Preface
 When a squad is on a mission they are allowed to leave the HQ with their resources and assigned vehicles. The squad has to maintain all those items throughout the mission. Since a mission can last several hours or days it is important for the squad to bring food and equipment for temporary sheltering/camping.
-# Recon Missions
+# Recon Tasks
 A squad will be assigned to a recon mission to discover and describe enemy locations and movement. This undergoing needs to be planned very well. Squads need to infiltrate enemy territory without any support and will be on their own. A recon mission can take up several hours. Squads will be dropped outside enemy territory and then have to march their way up to the recon target. When the recon target is reached the squad needs to provide as much information about enemy activity as possible. A squad will have to write down observations (RECONREP or SPOTREP) and then broadcast it to the headquarter. Broadcasting recon results is done by using a radio communication device. If no radio communication device is in use the recon squad has to report the results when returning to the headquarter. This might take up a lot of time since evaluation of the recon results can only start when the results are delivered. The headquarter will then evaluate the recon results. Depending on quality (accuracy) of the results the headquarter will create attack tasks out of it. If the accuracy of a recon result is not sufficient enough there will be no attack missions. This will slow down campaign progression since there is no combat happening.
 
 ## Recon Reports
@@ -20,8 +20,26 @@ Before a recon report will be converted into a real mission task there needs to 
 |checkStrength | In this phase the strength of the reported enemy will be validated. Note that if the reported strength is *higher* then the actual enemy strength the player will receive a very slight accuracy penalty. It is therefore always better to assume *more* enemy units than too few. Always count on the worst! |
 |checkType | This step will check for the type of an enemy unit. It is very difficult to differ between different armaments of units. This check will not be too picky. If a motorized unit is report it doesn't matter if they have an HMG or Anti-Tank mounted. A player will receive a bonus accuracy if the report fits exactly but he will not receive a penalty for not reporting it exactly |
 
+## Task Generation
+Recon reports are the resource CoopR needs to create mission tasks. Different reports will result in different kind of missions. It is important to note that only reports that have an accuracy **above 60%** are used for mission generation. All below this threshold will be used for Re-Recon tasks. Here are some examples:
 
-# Attack Missions
+| Recon Report| Task Type|
+| ------------- |-------------:|
+|Fireteam, Infantry, Static| Sniper Team |
+|Fireteam, Infantry, Moving| Sniper Team |
+|Fireteam, Motorized, Static| Sniper Team |
+|Squad, Infantry, Static| Assault |
+|Squad, Infantry, Patroling/Moving| Asymetric|
+|Squad, Motorized, Patroling| Asymetric|
+|Squad, Motorized, Moving| Mine Road|
+|Squad, Infantry, Defending| Conquer|
+|Platoon, Infantry, Defending| Conquer|
+|Platoon, Infantry, Static| Artillery Observer|
+|Platoon, Infantry, Patroling/Moving| Planned Ambush|
+
+## Re-Recon Missions
+
+# Attack Tasks
 These mission types define small attack raids on enemy positions. Besides eliminating enemy infantry groups these missions also include the destruction of enemy vehicles, supplies or buildings. Attack missions are lethal tasks and therefore planning the mission is the most important part. Squads need to be sure to have enough ammunition fight off enemy counter attacks. Retreating paths need to be defined as well as rally points if the situation gets too chaotic. It is also important to prepare infiltration and exfiltration schedules. A squad has no assigned helicopter they can use just like a toy. They need to request an infiltration vehicle and schedule an exfiltration location and time!
 
 # Infiltration & Exfiltration
