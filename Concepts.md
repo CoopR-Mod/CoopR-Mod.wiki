@@ -5,4 +5,4 @@ Listed here are all concepts for CoopR Mod
   - [Character](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Character-Concepts)
   - [Squad](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Squad-Concepts)
   - [Headquarter](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Headquarter-Concepts)
-  - [Missions](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Mission-Concepts)
+  - [Tasks](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Task-Concepts)
