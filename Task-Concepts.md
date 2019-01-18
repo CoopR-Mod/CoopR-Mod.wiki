@@ -39,8 +39,6 @@ Recon reports are the resource CoopR needs to create mission tasks. Different re
 
 ## Re-Recon Missions
 
-# Attack Tasks
-These mission types define small attack raids on enemy positions. Besides eliminating enemy infantry groups these missions also include the destruction of enemy vehicles, supplies or buildings. Attack missions are lethal tasks and therefore planning the mission is the most important part. Squads need to be sure to have enough ammunition fight off enemy counter attacks. Retreating paths need to be defined as well as rally points if the situation gets too chaotic. It is also important to prepare infiltration and exfiltration schedules. A squad has no assigned helicopter they can use just like a toy. They need to request an infiltration vehicle and schedule an exfiltration location and time!
 
 # Infiltration & Exfiltration
 A squad is not owning a vehicle pool. They have to request vehicles for their missions. Most importantly for missions is that they "book" infiltration and exfiltration vehicles. If a squad is out for an attack mission they need to be brought there by air for instance. But before they are deployed into the mission they also have to define when and where the transport helicopter has to return to pick them up again. If the squad will not appear at the exfiltration point as defined in the scheduling - the helicopter will leave the scene without them. Leaving them on their own. Surely the squad can request a new transport helicopter but this is out of the the planned situation and will result in a reputation and priority point penalty for the whole squad.
