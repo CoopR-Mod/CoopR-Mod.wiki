@@ -5,7 +5,7 @@ Here listed one can see all planned features and technical milestones as a roadm
 | Type|Name | Description  | Tasks Completed|
 | ------------- |------------- |:-------------|-------------:|
 | Gameplay|Supply Requests | Squads can call for supplies to prepare mission resources | 0/2 |
-| Gameplay|Recon Tasks | Squads can be assigned to recon tasks and report enemy positions and movement. Assault task will be generated out of these | 1/5 |
+| Gameplay|Recon Tasks | Squads can be assigned to recon tasks and report enemy positions and movement. Assault task will be generated out of these | 1/6 |
 | Technical|CoopR HQ Connection | The persistence layer can be setup to use the CoopR HQ webservices. This gives the option to have CoopR management features controlled with the browser | 0/1 |
 
 ## v0.10
