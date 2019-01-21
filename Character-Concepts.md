@@ -7,7 +7,7 @@ When creating a character you can chose a perk. This perk will enhance a charact
 
 | Perk|Role| Description  |
 | ------------- |:-------------|:-------------|
-| Connection |Medic| When a squadmember is unconsious the medic will still know about him being downed and therefore saves time to aid the wounded|
+|**Connection**|Medic| When a squadmember is unconsious the medic will still know about him being downed and therefore saves time to aid the wounded|
 
 # Reputation (RPT)
 Characters can receive reputation points for eliminating enemy units, vehicles, etc. Completing missions will give a fair amount of reputation points as well. In the future different actions, for instance giving an allied unit medical aid and such will add to the reputation system of the character as well.
