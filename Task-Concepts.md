@@ -55,3 +55,15 @@ The squadleader/groupleader has the option to request supplies for future missio
 
 # Infiltration & Exfiltration
 A squad is not owning a vehicle pool. They have to request vehicles for their missions. Most importantly for missions is that they "book" infiltration and exfiltration vehicles. If a squad is out for an attack mission they need to be brought there by air for instance. But before they are deployed into the mission they also have to define when and where the transport helicopter has to return to pick them up again. If the squad will not appear at the exfiltration point as defined in the scheduling - the helicopter will leave the scene without them. Leaving them on their own. Surely the squad can request a new transport helicopter but this is out of the the planned situation and will result in a reputation and priority point penalty for the whole squad.
+
+# Filler Tasks
+To have a little contrast to normal combat tasks there will be some little tasks which might be a bit stupid but funny somehow. They surely are good to grind a bit of reputation while there is no new task existing OR the squad leader is busy planning the assigned squad task.
+
+Here is a little brainstorming for Filler Tasks:
+
+| Type| Description  |
+| ------------- |:-------------|
+| Generals Chauffeur | The general is visiting the headquarters. He is landing at the helipad. Grab a jeep and do what is most important for the mission. Pick him up!|
+| Helping Hands | A supply truck with important equipment arrived at the headquarters. Help out the unloading as quickly as you can!|
+| Comradeship | Your comrades at the outpost need supplies and the designated logistics soldier is ill. You have to step in for him!|
+
