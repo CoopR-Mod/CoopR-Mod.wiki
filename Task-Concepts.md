@@ -66,5 +66,5 @@ Here is a little brainstorming for Filler Tasks:
 | Generals Chauffeur | The general is visiting the headquarters. He is landing at the helipad. Grab a jeep and do what is most important for the mission. Pick him up!|
 | Helping Hands | A supply truck with important equipment arrived at the headquarters. Help out the unloading as quickly as you can!|
 | Comradeship | Your comrades at the outpost need supplies and the designated logistics soldier is ill. You have to step in for him!|
-| Maintenance| Keep your equipped clean and in order. You will be issued several tasks to provide an enjoyable enviroment for everybody ;)|
+| Maintenance| Keep your equipment clean and in order. You will be issued several tasks to provide an enjoyable enviroment for everybody ;)|
 
