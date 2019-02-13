@@ -1,7 +1,7 @@
 # Preface
 When a squad is on a task they are allowed to leave the HQ with their resources and assigned vehicles. The squad has to maintain all those items throughout the mission. Since a task can last several hours or days it is important for the squad to bring food and equipment for temporary sheltering/camping. Tasks are being generated out of recon reports. One example would be the observation of a small enemy outpost. After the recon task finished successfully and the outpost has been discovered there will most likely be a new task avaiable to attack this outpost.
 
-# Sniper Team
+# Sniper Team Task
 This is a task type for solo players or small duos. Surely whole squads can take part in such a task but be sure there won't be much of a challenge for them. The team is assigned to high value targets or very small populated enemy positions.
 
 # Assault Tasks
