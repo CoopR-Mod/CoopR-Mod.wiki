@@ -39,12 +39,10 @@ Recon reports are the resource CoopR needs to create mission tasks. Different re
 | Recon Report| Task Type|
 | ------------- |-------------:|
 |Fireteam, Infantry, Static| Sniper Team |
-|Fireteam, Infantry, Moving| Sniper Team |
 |Fireteam, Motorized, Static| Sniper Team |
 |Squad, Infantry, Static| Assault |
-|Squad, Infantry, Patroling/Moving| Asymmetric|
+|Squad, Infantry, Patroling| Asymmetric|
 |Squad, Motorized, Patroling| Asymmetric|
-|Squad, Motorized, Moving| Asymmetric|
 |Squad, Infantry, Defending| Conquer|
 |Platoon, Infantry, Defending| Conquer|
 |Platoon, Infantry, Static| Artillery Observer|
