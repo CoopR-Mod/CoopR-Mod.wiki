@@ -4,6 +4,9 @@ When a squad is on a task they are allowed to leave the HQ with their resources 
 ## Sniper Team Task
 This is a task type for solo players or small duos. Surely whole squads can take part in such a task but be sure there won't be much of a challenge for them. The team is assigned to high value targets or very small populated enemy positions.
 
+## JTAC / Artillery Observer Task
+This task is mostly assigned against static armor or mechanized enemy units. Sometimes platoon sized enemy units that are defending fortified positions might be valid targets for this mission type as well.
+
 ## Assault Tasks
 These tasks will define rather small operations for single squads. Objective is very often the assault of small outposts where the enemy is mostly static and low risk of failure is guaranteed. To complete these kind of tasks the enemy units have to be eliminated in the given area and sometimes the squad has to garrison the outpost until further orders are defined.
 
