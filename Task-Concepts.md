@@ -1,16 +1,16 @@
 # Preface
 When a squad is on a task they are allowed to leave the HQ with their resources and assigned vehicles. The squad has to maintain all those items throughout the mission. Since a task can last several hours or days it is important for the squad to bring food and equipment for temporary sheltering/camping. Tasks are being generated out of recon reports. One example would be the observation of a small enemy outpost. After the recon task finished successfully and the outpost has been discovered there will most likely be a new task avaiable to attack this outpost.
-
-# Sniper Team Task
+# Combat Tasks
+## Sniper Team Task
 This is a task type for solo players or small duos. Surely whole squads can take part in such a task but be sure there won't be much of a challenge for them. The team is assigned to high value targets or very small populated enemy positions.
 
-# Assault Tasks
+## Assault Tasks
 These tasks will define rather small operations for single squads. Objective is very often the assault of small outposts where the enemy is mostly static and low risk of failure is guaranteed. To complete these kind of tasks the enemy units have to be eliminated in the given area and sometimes the squad has to garrison the outpost until further orders are defined.
 
-# Asymmetric Tasks
+## Asymmetric Tasks
 The objective is to disrupt the enemy and scatter their organisation. This includes hit and run missions, mining of roads and placing other explosive devices and sabotage of vehicles. These tasks sometimes can last several days. This for instance is because hit and run actions need several tactical retreats. The Squad therefore has to make sure they have equipment to build conceiled encampments.
 
-# Conquer Tasks
+## Conquer Tasks
 These tasks include a coordinate attack of several squads. Therefore a whole platoon needs to be assigned. The headquarter will only approve this tasks if enough squads are stated ready to take part in this operation. Scheduling is done via the CoopR-HQ webapp.
 
 # Recon Tasks
