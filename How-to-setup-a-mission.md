@@ -20,12 +20,13 @@ The first and most important module. Without it CoopR will not run at all. It al
 | Reputation per enemy (infantry)|Number| The reputation points gained per hostile infantry elimination|5 |
 | Wounded in Action malus multiplier|Number| The negativ modifier for reputation points if players get eliminated before being able to make an after action report | 0.5 |
 
-## CoopR HQ
+## CoopR Headquarter
 This module defines the location of the Headquarter. Its **position** reflects the spawn position for players joining the configured side and faction.
 ### Parameter
 
 | Name| Type| Description |Example|
 | ------------- |:-------------|:-------------|:-------------|
+| Headquarter Boundaries|String| The name of the circle/rectangle marker that defines the boundaries of the headquarters| "myMarkerForHQ" |
 | Side |Selection| The side this HQ is setup for.| West/East |
 | Faction |String| The faction this HQ is setup for (needs to fit for the side selection) | "BLU_F" |
 
