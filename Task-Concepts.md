@@ -52,6 +52,9 @@ Recon reports are the resource CoopR needs to create mission tasks. Different re
 |Platoon, Infantry, Static| Artillery Observer|
 |Platoon, Infantry, Patroling/Moving| Planned Ambush|
 
+### Freshness of reports
+When a recon report is delivered it automatically generates a task and puts it into the task queue. Now it can happen that for instance no squad will pop this queue and therefore the first task to get from the queue is still a very old one. There is a freshness check to validate the queue now and then. This will guarantee that tasks generated out of recon reports will still be visited by enemy units. The freshness check can either check the timestamp of the created task or the task area itself if any enemy units are still in the area. Or both!
+
 ## Re-Recon Missions
 In case the recon report is not accurate enough (below 60% accuracy) it will be put into the Re-Recon queue. This means a squad is tasked to return to the former recon position and rechecks the report. After that the rechecked report is broadcasted to the headquarter again. This time the validation phase will be a bit different. First the normal accuracy validation will happen. Afterwards the first and the new report will be compared. If the second report matches in more than 70% with the old one it is handled like the validation went wrong and the former report was actually right. This is still kinda dependend on the validation accuracy value. If the validation says 50% then it will be positively validated. If the validation was very low like for instance 20% then even when the new report matches 100% it won't be counted as accurate. This is to prevent players forcefully trying to generate a task at a location where no enemy is.
 
