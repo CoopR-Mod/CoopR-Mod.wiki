@@ -10,7 +10,7 @@
 * How to play 
 * [Development & Contributing](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Development-&-Contributing)
   - [Setup (Local)](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Setup-(Local))
-  - [Modules Structure](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Modules-Structures)
+  - [Modules Structure](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Modules-Structure)
   - [How to add a new feature](https://github.com/CoopR-Mod/CoopR-Mod/wiki/How-to-add-a-new-feature)
   - [Contributing Guidelines](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Contributing-Guidelines)
 * [Technical Documentation](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Technical-Documentation)
