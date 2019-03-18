@@ -4,8 +4,22 @@ You need to set up everything like a specific directory structure and get the mo
 
 ## 1.1 Mod Source
 First of all you need to checkout the mods source files in order to do changes on it at all. Easy way would be to run this in the command line: `git clone`. To make it simpler right away just do `git clone git@github.com:CoopR-Mod/CoopR-Mod.git 'C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr'`. Please be aware that your path to ArmA 3 might differ. Change it accordingly.
-## 1.2
-As for the current state it is needed to have a running **MySQL server** and **extDB3** mod active. This isn't very complicated to get done. First you can just download extDB3 via Steam Workshop. To run a MySQL server locally you can just use [XAMPP](https://www.apachefriends.org/de/index.html) which gives you a running MySQL server in a few clicks.
+## 1.2 Local Database (extDB3)
+As for the current state it is needed to have a running **MySQL server** and **extDB3** mod active. This isn't very complicated to get done. First you can just download extDB3 via Steam Workshop. To run a MySQL server locally you can just use [XAMPP](https://www.apachefriends.org/de/index.html) which gives you a running MySQL server in a few clicks. Simply follow these steps:
+1. Install [XAMPP](https://www.apachefriends.org/de/index.html)
+2. Start XAMPP and run a MySQL server with the User Interface ([Guide to use XAMPP and MySQL)](https://www.youtube.com/watch?v=qtIq6Z17u3E)
+3. Create a database called `coopr_local` with login `coopr` and password `coopr`.
+4. Download extDB3
+5. Open the mod folder of extDB3 and open the `extdb3_conf.ini` and add the following:
+```[Database]
+IP = 127.0.0.1
+Port = 3306
+Username = coopr
+Password =  coopr
+Database = coopr_local
+```
+6. That's it. Starting CoopR Mod later on should **not** through an error and creating a character should work.
+
 ## 1.3 Prerequisite Setup (Unpacked)
 To develop with the unpacked mod sources you have to do several steps. For this mod these steps are the following:
 1. Create a folder path matching the path structure defined in [$PBOPREFIX$](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/%24PBOPREFIX%24) in your Arma3 root directory. This might look like this in the end: `C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr`. If you executed the git command mentioned in [1.1 Get Mod Source](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Development-&-Contributing#11-get-mod-source) then this already happened. However rechecking the whole is never a bad idea.
