@@ -15,7 +15,7 @@ As for the current state it is needed to have a running **MySQL server** and **e
 IP = 127.0.0.1
 Port = 3306
 Username = coopr
-Password =  coopr
+Password = coopr
 Database = coopr_local
 ```
 6. That's it. Starting CoopR Mod later on should **not** through an error and creating a character should work.
