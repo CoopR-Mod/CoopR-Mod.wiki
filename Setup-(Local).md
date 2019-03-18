@@ -8,7 +8,7 @@ First of all you need to checkout the mods source files in order to do changes o
 As for the current state it is needed to have a running **MySQL server** and **extDB3** mod active. This isn't very complicated to get done. First you can just download extDB3 via Steam Workshop. To run a MySQL server locally you can just use [XAMPP](https://www.apachefriends.org/de/index.html) which gives you a running MySQL server in a few clicks. Simply follow these steps:
 1. Install [XAMPP](https://www.apachefriends.org/de/index.html)
 2. Start XAMPP and run a MySQL server with the User Interface ([Guide to use XAMPP and MySQL)](https://www.youtube.com/watch?v=qtIq6Z17u3E)
-3. Create a database called `coopr_local` with login `coopr` and password `coopr`.
+3. Create a database called `coopr_local` and a user with login `coopr` and password `coopr` that has access to the DB.
 4. Download [extDB3](https://bitbucket.org/torndeco/extdb3/downloads/extDB3-1031.7z)
 5. Open the mod folder of extDB3 and open the `extdb3_conf.ini` and add the following:
 ```[Database]
