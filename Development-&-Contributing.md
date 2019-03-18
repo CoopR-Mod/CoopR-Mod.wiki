@@ -34,5 +34,7 @@ INFO("adding +5 reputation to the player"); // CoopR logging statement
 
 9. Just launch a new Virtual Reality (or whatever you like) mission in the editor. Before we can test our function we need to initialize/setup CoopR-Mod. Editor modules are available to do so. Please read the guide on how to setup a simple CoopR mission: [How to setup a mission](https://github.com/CoopR-Mod/CoopR-Mod/wiki/How-to-setup-a-mission).
 
+## 3. Development Guidelines
+Please see [Contributing Guidelines](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Contributing-Guidelines) to know how to properly contribute to this project.
 
 
