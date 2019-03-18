@@ -1,6 +1,4 @@
-# Modules of CoopR
-Here is a rough listing of all modules used in CoopR Mod
-# Addons
+# Addons of CoopR
 Listed are all addons separated by different concerns and responsibilities. There are two categories of addons; **system** and **gameplay** that differ between the mods base systematics and the gameplay features being added.
 ## Core (System)
 This addon holds the initial functionality to startup the mod context. Also all project wide .cpp configurations like macro definitions, etc. are placed in here. See the core addon as the bootstrapping for the whole mod. If the setup validation fails in this script logic the whole mod will not be loaded properly.
