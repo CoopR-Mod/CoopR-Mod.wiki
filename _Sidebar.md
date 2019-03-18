@@ -9,6 +9,7 @@
 * [How to setup a mission](https://github.com/CoopR-Mod/CoopR-Mod/wiki/How-to-setup-a-mission)
 * How to play 
 * [Development & Contributing](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Development-&-Contributing)
+  - [Setup (Local)](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Setup-(Local))
   - [How to add a new feature](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Development-&-Contributing#how-to-add-a-new-feature)
   - [Addons](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Development-&-Contributing#addons)
   - [Contributing Guidelines](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Development-&-Contributing#contributing-guidelines)
