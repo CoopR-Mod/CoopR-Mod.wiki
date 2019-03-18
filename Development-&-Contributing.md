@@ -35,26 +35,7 @@ INFO("adding +5 reputation to the player"); // CoopR logging statement
 9. Just launch a new Virtual Reality (or whatever you like) mission in the editor. Before we can test our function we need to initialize/setup CoopR-Mod. Editor modules are available to do so. Please read the guide on how to setup a simple CoopR mission: [How to setup a mission](https://github.com/CoopR-Mod/CoopR-Mod/wiki/How-to-setup-a-mission).
 
 
-# Addons
-Listed are all addons separated by different concerns and responsibilities. There are two categories of addons; **system** and **gameplay** that differ between the mods base systematics and the gameplay features being added.
-### Core (System)
-This addon holds the initial functionality to startup the mod context. Also all project wide .cpp configurations like macro definitions, etc. are placed in here. See the core addon as the bootstrapping for the whole mod. If the setup validation fails in this script logic the whole mod will not be loaded properly.
-Core gameplay aspects are also placed here unless they do not own a scope that gives them enough functionality to be extracted into an own addon component. At the moment [Character Development](https://github.com/CoopR-Mod/CoopR-Mod/wiki/The-Idea#character-development) and it's squad counterpart is developed in here. As soon as they grow larger in scope they should be extracted into own addons.
-### Integration (System)
-This addon is a bit special. Here defined functions that are actually duplicates to the ones defined in the other addons. Why is that? The integration addon holds functions that call functionality from other mods like ACE3 or ALiVE. To integrate those functions into CoopR mod some things need to be done. As a mission author you have to define the **Integration Module** into your editor. Then you choose what foreign mods you want to integrate. The integration addons logic will then run *last* after all other addons have run. It is going to *override* functions that should be replaced with the counterpart that holds the integration script logic.
 
-**Example**:
-Addon *core* has a function called `coopr_fnc_addPlayerActions`. Without the *integration* addon defined (no *Integration Module* placed in the editor) the functionality of *core* will be called. If the *integration* addon has a function with the **same** name *and* the module is placed in the editor - then the integration module will override (recompile) with it's own function and therefore replacing the function defined by *core*.
-### Persistence (Gameplay & System)
-Here are all functions defined to persist the player, squad and campaign state to the local database or to the CoopR HQ webservice. Main concern is the conversion of player, squad, etc. state (variables) into a payload to be delivered to the persistence layers. Also calling the CoopR HQ Client extension is done from here.
-### Lobby(Gameplay)
-Players joining a CoopR mission will be redirect to the lobby where they can manage their characters and select one to play with. The addon consists of functions that are mostly handling user interface events. But besides these functions the lobby addon also defines functions to logout a character from a running mission and all the fetching calls agains the persistence layers which makes it dependent on it.
-### Armory (Gameplay)
-A collection of functions that handles the armory user interface interaction and how the mission makers can create the contents of the armory. The scripts also handle any determination of player roles regarding in what equipment they are allowed to received depending on their perk, skillset, etc.
-### Intelligence (Gameplay)
-All functionality that enables players to gather intelligence information (see [Intelligence & Informations](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Concepts-(CoopR-Mod)#intelligence--informations) for details) and deliver them to the intelligence officer NPC. These functions will handle everything from simply dropping intel items on elimination of units to marking the enemy positions on the map when enough intel information is collected.
-### Supply (Gameplay)
-Defines all scripts for the supplement features described in [Resources & Supplements](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Concepts-(CoopR-Mod)#resources--supplement) and as rough [idea description](https://github.com/CoopR-Mod/CoopR-Mod/wiki/The-Idea#resources--supplement). This includes dialogs for the supply request menu and logic to determine if a squad/player is able to call for supplies etc. Also the logic for onfield nourishments like water and food is defined in here.
 # Contributing Guidelines
 
 When contributing to this repository, please first discuss the change you wish to make via issue,
