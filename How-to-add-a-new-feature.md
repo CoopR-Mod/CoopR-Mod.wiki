@@ -1,4 +1,4 @@
-# How to add a new feature
+# Preface
 If you are keen to help out the mods development then this guide will tell you how to add a new feature or fix an existing bug. This will help you step by step and by example how to add a new feature to CoopR Mod. Please consider that the example feature is only for tutorial purpose and may not make much sense. You also can now check out a addon template with an example and some notes within the scripts to understand how to use logging macros. Therefore take a look into [New Addon Template](https://github.com/CoopR-Mod/CoopR-Mod/tree/master/contribution/templates/new_addon_template).
 ## 1. Development Setup
 Follow the steps mentioned here: [Setup (Local)](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Setup-(Local))
