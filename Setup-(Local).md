@@ -20,6 +20,10 @@ Database = coopr_local
 ```
 6. That's it. Starting CoopR Mod later on should **not** through an error and creating a character should work.
 
+**Alternatively you can watch the video guide for this step**
+
+[![IMAGE ALT TEXT HERE](https://i.ytimg.com/vi/1CsOEhtVyGk/hqdefault.jpg?sqp=-oaymwEZCPYBEIoBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLAeTOnIxykGnDWZO5zoTP2AQnJ06g)](https://www.youtube.com/watch?v=1CsOEhtVyGk)
+
 ## 1.3 Prerequisite Setup (Unpacked)
 To develop with the unpacked mod sources you have to do several steps. For this mod these steps are the following:
 1. Create a folder path matching the path structure defined in [$PBOPREFIX$](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/addons/core/%24PBOPREFIX%24) in your Arma3 root directory. This might look like this in the end: `C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr`. If you executed the git command mentioned in [1.1 Get Mod Source](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Development-&-Contributing#11-get-mod-source) then this already happened. However rechecking the whole is never a bad idea.
