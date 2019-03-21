@@ -14,7 +14,7 @@ The definition of all global macros is within the [Core](https://github.com/Coop
 | Name| Responsibility|
 | ------------- |:-------------|
 |debug.hpp|defines all macros for the use of debugging/log messages|
-|define.hpp|conventional file for predefined classes for GUI development|
+|define.hpp|conventional file for predefined classes for GUI development (*no need to touch*)|
 |globals.hpp|defines globally used hash keys and complex values as named macros|
 |helper.hpp|defines macros to avoid boilerplate SQF keywords or functions and to make constants for flags or boolean parameters easier to read|
 |testing.hpp|defines macros for unit tests|
