@@ -34,3 +34,5 @@ To develop with the unpacked mod sources you have to do several steps. For this 
 3. Start using [build_deploy_local.cmd](https://github.com/CoopR-Mod/CoopR-Mod/blob/master/build_deploy_local.cmd) (Windows) to build the mod and deploy it directly to your mod folder. Just run it from your CMD while within the root of the mod folder. The output of the build and deploy script should look like this: [build_deploy_local.cmd output](https://github.com/CoopR-Mod/CoopR-Mod/wiki/Development-&-Contributing#build_deploy_localcmd-output)
 
 4. Now let's see if ArmA 3 is starting with CoopR-Mod enabled. Use the your favorite launcher and load **@CoopR** as Mod and **@CBA_A3** as well. Start ArmA 3 and check if the mod loaded successfully by looking at the bottom of the main menu screen. There should be an icon that shows "CoopR Mod" when hovering over it.
+
+5. You should the be ready to use CoopR-Mod. Check the repository for the `demo_missions` folder. There are two missions. One with the future Altis server mission and one for development purposes (not up to date tho).
