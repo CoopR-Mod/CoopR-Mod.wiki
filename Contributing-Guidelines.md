@@ -8,6 +8,8 @@ Please note we have a code of conduct, please follow it in all your interactions
 ## Pull Request Process
 
 ### Git Workflow
+
+* Fork CoopR-Mod to your own repositories
 * Checkout the ``development`` branch
 * Pull the actual state of the ``development`` branch
 * Create a feature branch by this convention: ``feature/<short_description>``
@@ -15,7 +17,7 @@ Please note we have a code of conduct, please follow it in all your interactions
 * Commit messages **need** to be written as [conventional commits](https://www.conventionalcommits.org/en/v1.0.0-beta.2/#specification)
 (example: `feat(reputation): add logic to determine current reputation`)
 * Push your feature branch
-* Create a pull request -> `development`
+* Create a pull request -> `development` (of the original repository)
 * Await review and communicate
 
 ### Code of Conduct
