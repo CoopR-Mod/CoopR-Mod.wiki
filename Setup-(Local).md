@@ -36,4 +36,4 @@ To develop with the unpacked mod sources you have to do several steps. For this 
 
 4. Now let's see if ArmA 3 is starting with CoopR-Mod enabled. Use the your favorite launcher and load **@CoopR** as Mod and **@CBA_A3** as well. Start ArmA 3 and check if the mod loaded successfully by looking at the bottom of the main menu screen. There should be an icon that shows "CoopR Mod" when hovering over it.
 
-5. You should the be ready to use CoopR-Mod. Check the repository for the `demo_missions` folder. There are two missions. One with the future Altis server mission and one for development purposes (not up to date tho).
+5. You should the be ready to use CoopR-Mod. Check the repository for the `demo_missions` folder. There are two missions. One with the future Altis server mission and one for development purposes. Use the `DEV` mission to implement new features. It needs the least amount of mods to run.
