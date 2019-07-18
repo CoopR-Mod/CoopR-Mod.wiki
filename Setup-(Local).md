@@ -1,6 +1,6 @@
 # Local development setup
 Everything you need to know to have CoopR Mod locally running and ready for development.
-You need to set up everything like a specific directory structure and get the mods CoopR is dependend on. All you need to know is written down in the following steps. If you need help or having questions just hit our `#mod-development` discord channel: https://discord.gg/jyGYZU
+The first thing you need is to setup a mandatory directory structure and download all addons CoopR is depending on. All you need to know is written down in the following steps. If you need help or having questions just hit our `#mod-development` discord channel: https://discord.gg/jyGYZU
 
 ## 1.1 Mod Source
 First of all you need to checkout the mods source files in order to do changes on it at all. Easy way would be to run this in the command line: `git clone`. To make it simpler right away just do `git clone git@github.com:CoopR-Mod/CoopR-Mod.git 'C:\Program Files (x86)\Steam\steamapps\common\Arma 3\x\coopr'`. Please be aware that your path to ArmA 3 might differ. Change it accordingly.
