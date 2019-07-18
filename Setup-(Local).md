@@ -11,7 +11,8 @@ As for the current state it is needed to have a running **MySQL server** and **e
 3. Create a database called `coopr_local` and a user with login `coopr` and password `coopr` that has access to the DB.
 4. Download [extDB3](https://bitbucket.org/torndeco/extdb3/downloads/extDB3-1031.7z)
 5. Open the mod folder of extDB3 and open the `extdb3_conf.ini` and add the following:
-```[Database]
+```
+[Database] // << important it is called "Database" and not a custom name
 IP = 127.0.0.1
 Port = 3306
 Username = coopr
